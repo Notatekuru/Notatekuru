@@ -1,5 +1,3 @@
-# 🟠 NOTATEKURU
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=CC785C&height=180&section=header&text=NOTATEKURU&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Developer%20%7C%20Technology%20Enthusiast&descAlignY=60&descSize=15" width="100%" />
