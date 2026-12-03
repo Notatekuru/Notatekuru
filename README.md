@@ -7,6 +7,8 @@
 [![Website](https://img.shields.io/badge/WEBSITE-CC785C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://notate-portofolio.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GITHUB-292524?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Notatekuru)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-D97736?style=for-the-badge&logo=vercel&logoColor=white)](https://notate-portofolio.vercel.app/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hoshimi_sobanyah/)
+[![MIT License](https://img.shields.io/badge/License-MIT-CC785C?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
 
 </div>
 
@@ -56,6 +58,7 @@ I enjoy exploring new technologies, experimenting with programming, and transfor
 
 - 🌐 Website: [notate-portofolio.vercel.app](https://notate-portofolio.vercel.app/)
 - 🐙 GitHub: [@Notatekuru](https://github.com/Notatekuru)
+- 📸 Instagram: [@hoshimi_sobanyah](https://www.instagram.com/hoshimi_sobanyah/)
 
 ---
 
