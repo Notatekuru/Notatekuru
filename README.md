@@ -42,6 +42,10 @@ I enjoy exploring new technologies, experimenting with programming, and transfor
 
 <img src="https://github-readme-stats.vercel.app/api?username=Notatekuru&show_icons=true&theme=transparent&title_color=CC785C&icon_color=D97736&text_color=FFFFFF&border_color=CC785C&hide_border=false&count_private=true" width="49%" alt="GitHub Stats" />
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Notatekuru&layout=compact&theme=transparent&title_color=CC785C&text_color=FFFFFF&border_color=CC785C&hide_border=false" width="49%" alt="Top Languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Notatekuru&theme=dark&ring=CC785C&fire=D97736&currStreakLabel=CC785C&sideLabels=CC785C&border=CC785C" width="70%" alt="GitHub Streak" />
+
 </div>
 
 ### 📬 Connect With Me
