@@ -46,4 +46,27 @@ I enjoy exploring new technologies, experimenting with programming, and transfor
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Notatekuru&show_icons=true&theme=transparent&title_color=CC785C&icon_color=D97736&text_color=FFFFFF&border_color=CC
+<img src="https://github-readme-stats.vercel.app/api?username=Notatekuru&show_icons=true&theme=transparent&title_color=CC785C&icon_color=D97736&text_color=FFFFFF&border_color=CC785C&hide_border=false&count_private=true" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Notatekuru&layout=compact&theme=transparent&title_color=CC785C&text_color=FFFFFF&border_color=CC785C&hide_border=false" width="49%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Notatekuru&theme=dark&ring=CC785C&fire=D97736&currStreakLabel=CC785C&sideLabels=CC785C&border=CC785C" width="70%" />
+
+</div>
+
+### 📬 Connect With Me
+
+- 🌐 Website: [notate-portofolio.vercel.app](https://notate-portofolio.vercel.app/)
+- 🐙 GitHub: [@Notatekuru](https://github.com/Notatekuru)
+
+---
+
+<div align="center">
+
+### 🟠 Thanks for Visiting!
+
+*Turning imagination into innovation.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=CC785C&height=100&section=footer" width="100%" />
+
+</div>
