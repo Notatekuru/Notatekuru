@@ -30,14 +30,14 @@ I love learning new things, experimenting with software development, and creatin
 </div>
 
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 | Project | Description | Category |
 |---|---|---|
 | [NOTATE PERSONA](https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO) | Personal portfolio website | Web Development |
 | TWS Lock Controller | TWS gesture-based Windows lock controller and interactive simulator | Python, HTML |
 
-### 📊 GitHub Statistics
+### GitHub Statistics
 
 <div align="center">
 
@@ -45,7 +45,7 @@ I love learning new things, experimenting with software development, and creatin
 
 </div>
 
-### 📫 Connect With Me
+### Connect With Me
 
 <div align="center">
 
