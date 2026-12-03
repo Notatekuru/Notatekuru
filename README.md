@@ -25,7 +25,10 @@ I love learning new things, experimenting with software development, and creatin
 
 ### 🛠️ Skills & Technologies
 
-<!-- Add additional technology badges here -->
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&theme=dark" alt="Technology Stack" />
+</div>
+
 
 ### 🚀 Featured Projects
 
