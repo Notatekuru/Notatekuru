@@ -1,8 +1,19 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=CC785C&height=180&section=header&text=NOTATEKURU&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Developer%20%7C%20Technology%20Enthusiast&descAlignY=60&descSize=15" width="100%" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=CC785C&center=true&vCenter=true&width=650&lines=Creative+Developer;Software+%26+Web+Developer;Technology+Enthusiast;Building+Ideas+Into+Reality;Welcome+to+Notatekuru!" alt="Typing SVG" />
+
+<br/>
+
+<a href="LICENSE"><img src="https://img.shields.io/badge/MIT%20License-CC785C?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License" /></a>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
 
 </div>
 
@@ -14,7 +25,7 @@ I love learning new things, experimenting with software development, and creatin
 
 ### 🛠️ Skills & Technologies
 
-<!-- Add your technology badges here -->
+<!-- Add additional technology badges here -->
 
 ### 🚀 Featured Projects
 
@@ -36,13 +47,13 @@ I love learning new things, experimenting with software development, and creatin
 <div align="center">
 
 <a href="https://github.com/Notatekuru">
-  <img src="https://img.shields.io/badge/GitHub-Notatekuru-292524?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Notatekuru-292524?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <a href="https://www.instagram.com/hoshimi_sobanyah/">
-  <img src="https://img.shields.io/badge/Instagram-hoshimi__sobanyah-CC785C?style=for-the-badge&logo=instagram&logoColor=white" />
+<img src="https://img.shields.io/badge/Instagram-hoshimi__sobanyah-CC785C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="https://notate-portofolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-D97736?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-D97736?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 
 </div>
