@@ -76,7 +76,7 @@
 <br/>
 
 <table width="100%" border="0" cellpadding="10" cellspacing="0">
-<tr><td align="center" bgcolor="#100D09"><b>▣ ACCESS.NODE　/　COMMUNICATION CHANNELS</b> <sub>　CONNECTIONS OPEN</sub></td></tr>
+<tr><td align="center"><img src="./assets/pixel-access-node.svg" alt="Animated pixel access node communication panel" width="100%" /></td></tr>
 <tr><td align="center">
 <div align="center">
 
@@ -88,13 +88,11 @@
 </td></tr>
 </table>
 
+<br/>
+
 <div align="center">
 
-<sub>SYS.LOG // END OF TRANSMISSION</sub>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=9&duration=2400&pause=800&color=E7A13A&center=true&vCenter=true&width=760&height=45&lines=THANKS+FOR+VISITING;%3E%3E+SIGNAL+TERMINATED+%3C%3C" alt="Pixel outro animation" />
-
-<b><code>BUILD IDEAS. CONNECT SYSTEMS. CREATE THE FUTURE.</code></b>
+<img src="./assets/pixel-syslog-outro.svg" alt="Animated pixel system log outro" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9A6428,50:241608,100:080706&height=160&section=footer&animation=twinkling" width="100%" />
 
