@@ -11,7 +11,7 @@
 
 <font color="#D99A3A">
 
-<table width="100%" border="1" bordercolor="#8D541B" cellpadding="8" cellspacing="0">
+<table width="100%" border="0" cellpadding="8" cellspacing="0">
 <tr><td align="center">
 <div align="center">
 
