@@ -1,21 +1,43 @@
-<div align="center">
+ <div align="center">
 
-<!---->
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+notatekuru+%F0%9F%91%8B" width="100%" alt="Animated introduction with four rotating messages" />
+<!-- ANIMATED PIXEL ROOM HEADER -->
+<img src="./assets/notatekuru-pixel-room-blue.gif" width="100%" alt="Notatekuru Animated Blue Pixel Room" />
 
 <br/>
 
-<a href="https://x.com/NOtatekuru"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://github.com/notatekuru"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
-<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=22&pause=1000&color=63C7FF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+NOTATEKURU+%F0%9F%91%8B;Creative+Developer;Technology+Enthusiast;Building+Ideas+Into+Reality" width="100%" alt="Animated introduction" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=299CFF&center=true&vCenter=true&width=900&height=45&lines=NOTATE-PERSONA-3-RELOAD-PORTOFOLIO;APLIKASI-GO-A-DO;EARBUDS-LOCKSCREEN-CONTROLLER;photobooth;Claude-BugHunter;OpenWA;zinc" width="100%" alt="Rotating project repository names" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=notatekuru&label=PROFILE+VIEWS&color=C59BFF&style=flat-square" alt="Profile views" />
+<!-- TECHNOLOGY BADGES -->
+<a href="LICENSE"><img src="https://img.shields.io/badge/MIT%20License-1677D2?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License" /></a>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/HTML5-1687C9?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/Unity-163A5F?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+<img src="https://img.shields.io/badge/JavaScript-F0C94D?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Express.js-176B9B?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+
+<br/><br/>
+
+<a href="https://github.com/Notatekuru">
+<img src="https://img.shields.io/badge/GitHub-Notatekuru-0D2B52?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/hoshimi_sobanyah/">
+<img src="https://img.shields.io/badge/Instagram-hoshimi__sobanyah-1677D2?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://notate-portofolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-299CFF?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Notatekuru&label=PROFILE+VIEWS&color=1677D2&style=flat-square" alt="Profile views" />
 
 </div>
 
@@ -24,30 +46,44 @@
 ## 01. whoami
 
 ```typescript
-const SOBAA = {
-  github: "@notatekuru",
-  role: "✏️ your role",
-  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
+const NOTATEKURU = {
+  github: "@Notatekuru",
+  identity: "SOBAA",
+  role: "Creative Developer",
+  currently: "Building digital experiences",
   interests: [
-    "Consumer Technology",
-    "AI & Creative Technology",
-    "3D Wearable Fashion",
-    "Onchain Products",
-    "Neurotechnology"
+    "Software Development",
+    "Web Development",
+    "Artificial Intelligence",
+    "Creative Technology",
+    "Interactive Applications",
+    "Digital Experiences"
   ],
-  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
-  philosophy: "Make useful things, then make them fun and fundable."
+  technologies: [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python",
+    "Node.js",
+    "Express.js"
+  ],
+  tools: [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Docker"
+  ],
+  philosophy: "Building Ideas Into Reality."
 };
 ```
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>I'm Notatekuru, a creative developer and technology enthusiast who enjoys exploring technology and creating digital experiences.</em>
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>I love experimenting with software, learning new technologies, and transforming creative ideas into practical projects.</em>
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>My goal is to keep learning, building, and discovering new possibilities through technology.</em>
 
-> nobody owns a fox.
+> "Building Ideas Into Reality."
 
 ---
 
@@ -55,21 +91,18 @@ const SOBAA = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,bash,git,github,vscode&perline=8&theme=dark" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&perline=5&theme=dark" width="90%" alt="Technology Stack" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/TypeScript-07050C?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-A66CCD?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Move-C59BFF?style=flat-square&logoColor=07050C" alt="Move" />
-<img src="https://img.shields.io/badge/HTML-07050C?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-A66CCD?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/Shell-C59BFF?style=flat-square&logo=gnubash&logoColor=07050C" alt="Shell" />
-<img src="https://img.shields.io/badge/SQL-07050C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Frontend-1677D2?style=flat-square" />
+<img src="https://img.shields.io/badge/Backend-0D2B52?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-299CFF?style=flat-square" />
+<img src="https://img.shields.io/badge/Creative%20Development-63C7FF?style=flat-square&labelColor=0D2B52" />
 
 <br/><br/>
 
-<em>✏️ The tools you reach for, in a sentence.</em>
+<em>Exploring technology, creating solutions, and building digital experiences.</em>
 
 </div>
 
@@ -81,31 +114,23 @@ const SOBAA = {
 <tr>
 <td width="50%" valign="top">
 
-### claude-cursor-tips-for-creatives
+### NOTATE PERSONA
 
-<em>✏️ Say this in your own words.</em>
+Personal portfolio website and creative developer project.
 
-No terminal required.
-
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/notatekuru?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-1677D2?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### token-slayer
+### APLIKASI GO-A-DO
 
-<em>✏️ Say this in your own words.</em>
+An application development project.
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/notatekuru?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/Notatekuru/APLIKASI-GO-A-DO">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-0D2B52?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -113,31 +138,47 @@ No terminal required.
 <tr>
 <td width="50%" valign="top">
 
-### qonnek
+### EARBUDS LOCKSCREEN CONTROLLER
 
-<em>✏️ Say this in your own words.</em>
+TWS gesture-based Windows lock controller and interactive simulator.
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/notatekuru?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/Notatekuru/EARBUDS-LOCKSCREEN-CONTROLLER-">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-299CFF?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### STTH-buildathon
+### PHOTOBOOTH
 
-<em>✏️ What you built and why it matters.</em>
+A creative photo booth project.
 
-<em>✏️ What you built and why it matters.</em>
+<a href="https://github.com/Notatekuru/photobooth">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-1677D2?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<em>✏️ What you built and why it matters.</em>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/notatekuru?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
+### CLAUDE BUGHUNTER
+
+A project exploring development and bug hunting.
+
+<a href="https://github.com/Notatekuru/Claude-BugHunter">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-0D2B52?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### OPENWA
+
+An open-source project.
+
+<a href="https://github.com/Notatekuru/OpenWA">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-299CFF?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -145,21 +186,25 @@ No terminal required.
 </table>
 
 <details>
-<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
+<summary><b>More repositories & projects</b></summary>
 
 <br/>
 
-**willow**
+**zinc**
 
-<em>✏️ What you built and why it matters.</em>
+<a href="https://github.com/Notatekuru/zinc">Explore repository</a>
 
-[Explore repository](https://github.com/notatekuru?tab=repositories)
+**syan-s-portfolio**
 
-**Wal-site**
+<a href="https://github.com/Notatekuru/syan-s-portfolio">Explore repository</a>
 
-<em>✏️ What you built and why it matters.</em>
+**ontopcommunity**
 
-[Explore repository](https://github.com/notatekuru?tab=repositories)
+<a href="https://github.com/Notatekuru/ontopcommunity">Explore repository</a>
+
+**h2rhenry.github.io**
+
+<a href="https://github.com/Notatekuru/h2rhenry.github.io">Explore repository</a>
 
 </details>
 
@@ -169,18 +214,18 @@ No terminal required.
 
 <div align="center">
 
-### YAPPA
+### NOTATEKURU PROJECT SPACE
 
-<em>✏️ Say this in your own words.</em>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1500&color=63C7FF&center=true&vCenter=true&width=800&height=60&lines=Creating+Digital+Experiences;Exploring+Creative+Technology;Developing+New+Ideas;Turning+Concepts+Into+Reality" alt="Currently building animation" />
 
-<em>✏️ Say this in your own words.</em>
+<br/>
 
-<img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
+<img src="https://img.shields.io/badge/STATUS-CONTINUOUSLY_BUILDING-1677D2?style=for-the-badge&labelColor=071426" />
 
 <br/><br/>
 
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/MEET_YAPPA-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa website" />
+<a href="https://notate-portofolio.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-299CFF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 </div>
@@ -191,32 +236,19 @@ No terminal required.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=notatekuru&theme=github-dark&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/stats?username=notatekuru&theme=github-dark&mode=dark" width="49%" alt="Mewtu GitHub statistics" />
-</picture>
+<img src="https://www.gitskins.com/api/section/stats?username=Notatekuru&theme=github-dark&mode=dark" width="49%" alt="GitHub statistics" />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=notatekuru&theme=github-dark&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/stack?username=notatekuru&theme=github-dark&mode=dark" width="49%" alt="Most used languages" />
-</picture>
+<img src="https://www.gitskins.com/api/section/stack?username=Notatekuru&theme=github-dark&mode=dark" width="49%" alt="Most used languages" />
 
 <br/><br/>
 
-<h3>MEWTU CONTRIBUTION TRAIL</h3>
+<h3>NOTATEKURU CONTRIBUTION TRAIL</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=notatekuru&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=notatekuru&theme=github-dark&mode=dark" />
-  <img alt="Baddie GitHub contribution snake" src="https://www.gitskins.com/api/section/heatmap?username=notatekuru&theme=github-dark&mode=dark" width="100%" />
-</picture>
+<img src="https://www.gitskins.com/api/section/heatmap?username=Notatekuru&theme=github-dark&mode=dark" width="100%" alt="GitHub contribution heatmap" />
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=notatekuru&theme=default&hide_border=true&background=FFF8EF&ring=743C91&fire=A66CCD&currStreakLabel=743C91&sideLabels=3D0F3F&dates=743C91" />
-  <img src="https://streak-stats.demolab.com?user=notatekuru&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
-</picture>
+<img src="https://streak-stats.demolab.com?user=Notatekuru&theme=dark&hide_border=true&background=071426&ring=299CFF&fire=63C7FF&currStreakLabel=63C7FF&sideLabels=8CCEFF&dates=8CCEFF&border=1677D2" width="75%" alt="GitHub contribution streak" />
 
 </div>
 
@@ -224,28 +256,22 @@ No terminal required.
 
 ## 06. beyond github
 
-<em>✏️ Say this in your own words.</em>
+I enjoy exploring the intersection of creativity and technology.
 
-<em>✏️ Say this in your own words.</em>
+From software development to interactive digital experiences, I believe every idea has the potential to become something meaningful.
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
+I'm always interested in learning, experimenting, and building new things.
 
 <div align="center">
 
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/YAPPA-07050C?style=for-the-badge" />
+<a href="https://github.com/Notatekuru">
+<img src="https://img.shields.io/badge/GITHUB-0D2B52?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://junohauz.xyz">
-<img src="https://img.shields.io/badge/JUNOHAUZ-A66CCD?style=for-the-badge" />
+<a href="https://www.instagram.com/hoshimi_sobanyah/">
+<img src="https://img.shields.io/badge/INSTAGRAM-1677D2?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
-<a href="https://luma.com/user/mews">
-<img src="https://img.shields.io/badge/EVENTS-C59BFF?style=for-the-badge" />
+<a href="https://notate-portofolio.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-299CFF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 </div>
@@ -256,27 +282,22 @@ No terminal required.
 
 ## 07. let's make something useful
 
-<em>✏️ Say this in your own words.</em>
-<em>✏️ Say this in your own words.</em>
-
-<br/>
-
-<!---->
-
-<br/>
-
-<a href="https://github.com/notatekuru">GitHub</a> · <a href="https://x.com/NOtatekuru">X</a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=19&pause=1200&color=63C7FF&center=true&vCenter=true&width=750&height=50&lines=Thanks+for+visiting+my+profile!;Keep+creating.+Keep+building.;See+you+in+the+next+project!" alt="Closing animation" />
 
 <br/><br/>
 
-<em>✏️ Say this in your own words.</em>
+**Building Ideas Into Reality.**
 
-<sub><em>✏️ Say this in your own words.</em> <!----> </sub>
+<br/>
+
+<sub>NOTATEKURU · SOBAA · CREATIVE DEVELOPER</sub>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:071426,40:0D2B52,75:1677D2,100:63C7FF" width="100%" alt="Blue animated footer" />
 
 </div>
 
-<p align="center"><sub>SOBAA · <a href="https://www.gitskins.com/readme-generator?template=community-not-your-average-readme-40hi">Not Your Average README</a> template by <a href="https://www.gitskins.com/creators/baddiecodes">@baddiecodes</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center">
+<sub>Inspired by Not Your Average README · Customized for Notatekuru</sub>
+</p>
