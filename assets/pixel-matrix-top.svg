@@ -6,10 +6,7 @@
  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="769" height="92" fill="#0D0B08"/><rect width="769" height="92" fill="url(#grid)"/>
-<text x="384.5" y="27" text-anchor="middle" fill="#E7A13A" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">SYSTEM BOOTING...</text>
-<text x="384.5" y="27" text-anchor="middle" fill="#E7A13A" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2" opacity="0">
- <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.22;0.34;1" dur="6s" repeatCount="indefinite"/>
-</text>
+<text x="384.5" y="27" text-anchor="middle" fill="#E7A13A" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2" opacity="1">SYSTEM BOOTING...<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.22;0.34;1" dur="6s" repeatCount="indefinite"/></text>
 <rect x="0" y="0" width="769" height="92" fill="none" stroke="#080706" stroke-width="2"/>
 <g>
 <rect x="245" y="51" width="17" height="17" rx="2" fill="#C58A38" opacity="0"><animate attributeName="opacity" values="0;0;0.45;1;0.6" keyTimes="0;0.320;0.360;0.420;1" dur="6s" repeatCount="indefinite"/><animate attributeName="filter" values="none;none;url(#glow);url(#glow);none" keyTimes="0;0.320;0.390;0.75;1" dur="6s" repeatCount="indefinite"/></rect>
