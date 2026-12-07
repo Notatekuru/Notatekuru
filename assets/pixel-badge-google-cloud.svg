@@ -1,7 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="250" height="58" viewBox="0 0 250 58" role="img" aria-label="CLOUD PLATFORM: GOOGLE CLOUD">
+<defs>
+<filter id="amberGlow" x="-30%" y="-30%" width="160%" height="160%">
+<feGaussianBlur stdDeviation="2.2" result="blur"/>
+<feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="screen"><rect x="12" y="7" width="226" height="44"/></clipPath>
+</defs>
 <rect width="250" height="58" fill="#080706"/>
-<path d="M7 0H243V5H250V53H243V58H7V53H0V5H7Z" fill="#241608" stroke="#C58A38" stroke-width="2" shape-rendering="crispEdges"/>
+<path d="M7 0H243V5H250V53H243V58H7V53H0V5H7Z" fill="#241608" stroke="#C58A38" stroke-width="2" shape-rendering="crispEdges" filter="url(#amberGlow)">
+<animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2.4s" repeatCount="indefinite"/>
+
 <path d="M12 7H238V51H12Z" fill="#100D09" stroke="#8D541B" stroke-width="1" shape-rendering="crispEdges"/>
+<g clip-path="url(#screen)">
+<rect x="12" y="7" width="226" height="7" fill="#E7A13A" opacity="0.18">
+<animate attributeName="y" values="-8;51" dur="2.8s" repeatCount="indefinite"/>
+</rect>
+</g>
+<path d="M14 9H236" stroke="#F0C477" stroke-width="1" opacity="0">
+<animate attributeName="opacity" values="0;0.7;0" dur="2.4s" repeatCount="indefinite"/>
+</path>
 <path d="M17 13h6v6h-6z M29 13h6v6h-6z M17 25h6v6h-6z M29 25h6v6h-6z" fill="#C58A38"/>
 <text x="46" y="23" fill="#9A6428" font-family="monospace" font-size="9" font-weight="bold" letter-spacing="1.5">CLOUD PLATFORM</text>
 <text x="46" y="42" fill="#F0C477" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="0.7">GOOGLE CLOUD</text>
