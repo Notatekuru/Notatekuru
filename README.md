@@ -6,7 +6,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B0907&height=8&section=header" width="100%" />
 
-<img src="./assets/pixel-matrix-top.svg" alt="System boot text fading into an animated amber pixel matrix" width="100%" />
+<img src="./assets/pixel-matrix-top.svg?v=3" alt="Amber and bronze system boot text fading into animated pixel squares" width="100%" />
 
 
 <font color="#D99A3A">
@@ -95,7 +95,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9A6428,50:241608,100:080706&height=160&section=footer&animation=twinkling" width="100%" />
 
-<img src="./assets/pixel-matrix-bottom.svg" alt="Animated green pixel matrix below footer capsule" width="100%" />
+<img src="./assets/pixel-matrix-bottom.svg?v=3" alt="Animated amber and bronze pixel matrix below footer capsule" width="100%" />
 
 </font>
 </div>
