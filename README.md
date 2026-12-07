@@ -16,16 +16,18 @@
 <sub><b>● CONTROL.SYS</b>　 <code>[PROFILE INTERFACE]</code> <span>　STATUS: ONLINE</span></sub>
 </td></tr>
 <tr><td align="center">
-<table width="100%" cellpadding="6" cellspacing="4">
-<tr>
-<td width="50%" align="center" bgcolor="#171109"><b>01 / SCI-FI</b><br/><sub>CREATIVE SYSTEMS</sub></td>
-<td width="50%" align="center" bgcolor="#171109"><b>02 / RETRO</b><br/><sub>PIXEL AESTHETIC</sub></td>
-</tr>
-<tr>
-<td align="center" bgcolor="#171109"><b>03 / MONOCHROME</b><br/><sub>TERMINAL MODE</sub></td>
-<td align="center" bgcolor="#171109"><b>04 / DEVELOPER</b><br/><sub>BUILD & EXPLORE</sub></td>
-</tr>
-</table>
+<div align="center">
+
+<a href="LICENSE"><img src="https://img.shields.io/badge/MIT_LICENSE-C58A38?style=for-the-badge&logo=opensourceinitiative&logoColor=080706&labelColor=241608" alt="MIT License" /></a>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=080706" alt="JavaScript" />
+<img src="https://img.shields.io/badge/GOOGLE_CLOUD-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/UNITY-FFFFFF?style=for-the-badge&logo=unity&logoColor=080706" alt="Unity" />
+<img src="https://img.shields.io/badge/EXPRESS.JS-777777?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+
+</div>
 </td></tr>
 </table>
 
