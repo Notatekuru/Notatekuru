@@ -8,10 +8,6 @@
 <clipPath id="screen"><rect x="12" y="7" width="226" height="44"/></clipPath>
 </defs>
 <rect width="250" height="58" fill="#080706"/>
-<path d="M7 0H243V5H250V53H243V58H7V53H0V5H7Z" fill="#241608" stroke="#C58A38" stroke-width="2" shape-rendering="crispEdges" filter="url(#amberGlow)">
-<animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2.4s" repeatCount="indefinite"/>
-</path>
-<path d="M12 7H238V51H12Z" fill="#100D09" stroke="#8D541B" stroke-width="1" shape-rendering="crispEdges"/>
 <g clip-path="url(#screen)">
 <rect x="12" y="7" width="226" height="7" fill="#E7A13A" opacity="0.18">
 <animate attributeName="y" values="-8;51" dur="2.8s" repeatCount="indefinite"/>
