@@ -61,7 +61,7 @@
 <br/>
 
 <table width="100%" border="0" cellpadding="10" cellspacing="0">
-<tr><td align="center" bgcolor="#100D09"><b>▣ THERMAL.CRV　/　GITHUB ACTIVITY ANALYSIS</b> <sub>　LIVE METRICS</sub></td></tr>
+<tr><td align="center"><img src="./assets/pixel-thermal-crv.svg" alt="Pixel terminal header: Thermal CRV GitHub Activity Analysis — Live Metrics" width="100%" /></td></tr>
 <tr><td align="center">
 <div align="center">
 
