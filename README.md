@@ -116,9 +116,9 @@ A TWS gesture-based Windows lock controller and interactive simulator.<br/><br/>
 <tr><td align="center">
 <div align="center">
 
-<a href="https://github.com/Notatekuru"><img src="https://img.shields.io/badge/GITHUB-Notatekuru-171109?style=for-the-badge&logo=github&logoColor=E7A13A&labelColor=100D09" alt="GitHub" /></a>
-<a href="https://www.instagram.com/hoshimi_sobanyah/"><img src="https://img.shields.io/badge/INSTAGRAM-hoshimi__sobanyah-171109?style=for-the-badge&logo=instagram&logoColor=E7A13A&labelColor=100D09" alt="Instagram" /></a>
-<a href="https://notate-portofolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN_SITE-171109?style=for-the-badge&logo=vercel&logoColor=E7A13A&labelColor=100D09" alt="Portfolio" /></a>
+<a href="https://github.com/Notatekuru"><img src="./assets/pixel-github.svg" alt="Pixel badge: GitHub Notatekuru" /></a>
+<a href="https://www.instagram.com/hoshimi_sobanyah/"><img src="./assets/pixel-instagram.svg" alt="Pixel badge: Instagram" /></a>
+<a href="https://notate-portofolio.vercel.app/"><img src="./assets/pixel-portfolio.svg" alt="Pixel badge: Portfolio" /></a>
 
 </div>
 </td></tr>
