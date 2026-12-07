@@ -12,9 +12,6 @@
 <font color="#D99A3A">
 
 <table width="100%" border="1" bordercolor="#8D541B" cellpadding="8" cellspacing="0">
-<tr><td align="center" bgcolor="#100D09">
-<sub><b>● CONTROL.SYS</b>　 <code>[PROFILE INTERFACE]</code> <span>　STATUS: ONLINE</span></sub>
-</td></tr>
 <tr><td align="center">
 <div align="center">
 
