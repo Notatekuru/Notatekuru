@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="./assets/pixel-matrix-top.svg" alt="Animated green pixel matrix above header capsule" width="100%" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080706,50:241608,100:9A6428&height=190&section=header&text=NOTATEKURU&fontSize=48&fontColor=C58A38&animation=twinkling&fontAlignY=36&desc=PERSONAL%20SYSTEM%20INTERFACE%20%2F%2F%20ONLINE&descAlignY=58&descSize=13" width="100%" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=10&duration=2200&pause=700&color=E7A13A&center=true&vCenter=true&width=760&height=55&lines=%3E%3E+INITIALIZING+PIXEL+CORE...;%3E%3E+LOADING+CREATIVE+MODULES...;%3E%3E+SYSTEM+ONLINE+%E2%96%88;%3E%3E+WELCOME+TO+NOTATEKURU" alt="Animated pixel terminal intro" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B0907&height=8&section=header" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=11&duration=2800&pause=900&color=E7A13A&center=true&vCenter=true&width=700&height=45&lines=SYSTEM+BOOTING...;CREATIVE+DEVELOPER;WEB+%2F+SOFTWARE+%2F+AI;WELCOME+TO+MY+TERMINAL" alt="Pixel terminal typing animation" />
+<img src="./assets/pixel-matrix-top.svg" alt="System boot text fading into an animated amber pixel matrix" width="100%" />
 
 
 <font color="#D99A3A">
