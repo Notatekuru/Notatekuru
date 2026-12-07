@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B0907&height=150&section=header&text=NOTATEKURU&fontSize=42&fontColor=F0A33A&animation=fadeIn&fontAlignY=38&desc=PERSONAL%20SYSTEM%20INTERFACE%20%2F%2F%20ONLINE&descAlignY=62&descSize=12" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B0907,241506,8D541B&height=190&section=header&text=NOTATEKURU&fontSize=48&fontColor=E7A13A&animation=twinkling&fontAlignY=36&desc=PERSONAL%20SYSTEM%20INTERFACE%20%2F%2F%20ONLINE&descAlignY=58&descSize=13" width="100%" />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=10&duration=2200&pause=700&color=E7A13A&center=true&vCenter=true&width=760&height=55&lines=%3E%3E+INITIALIZING+PIXEL+CORE...;%3E%3E+LOADING+CREATIVE+MODULES...;%3E%3E+SYSTEM+ONLINE+%E2%96%88;%3E%3E+WELCOME+TO+NOTATEKURU" alt="Animated pixel terminal intro" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0907&height=8&section=header" width="100%" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=11&duration=2800&pause=900&color=E7A13A&center=true&vCenter=true&width=700&height=45&lines=SYSTEM+BOOTING...;CREATIVE+DEVELOPER;WEB+%2F+SOFTWARE+%2F+AI;WELCOME+TO+MY+TERMINAL" alt="Pixel terminal typing animation" />
 
@@ -124,9 +128,11 @@ A TWS gesture-based Windows lock controller and interactive simulator.<br/><br/>
 
 <sub>SYS.LOG // END OF TRANSMISSION</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B0907&height=110&section=footer&animation=fadeIn" width="100%" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=9&duration=2400&pause=800&color=E7A13A&center=true&vCenter=true&width=760&height=45&lines=THANKS+FOR+VISITING;%3E%3E+SIGNAL+TERMINATED+%3C%3C" alt="Pixel outro animation" />
 
 <b><code>BUILD IDEAS. CONNECT SYSTEMS. CREATE THE FUTURE.</code></b>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8D541B,241506,0B0907&height=160&section=footer&animation=twinkling" width="100%" />
 
 </font>
 </div>
