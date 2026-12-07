@@ -1,85 +1,189 @@
+
+<!-- ===================================================== -->
+<!-- NOTATEKURU - PIXEL DEVELOPER UNIVERSE                 -->
+<!-- ===================================================== -->
+
 <div align="center">
 
-<!-- Animated capsule header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,45:0D2B52,100:1677D2&height=105&section=header&text=NOTATEKURU&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="NOTATEKURU animated capsule header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1008,50:713D16,100:CC785C&height=190&section=header&text=NOTATEKURU&fontSize=55&fontColor=FFD58A&fontAlignY=38&animation=fadeIn&desc=CREATIVE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=12&descAlignY=60"/>
 
-<!-- Pixel-art room banner (self-hosted in this repository) -->
-<img src="https://raw.githubusercontent.com/Notatekuru/Notatekuru/main/assets/notatekuru-pixel-room-blue.gif" width="100%" alt="Animated pixel-art workspace" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=16&duration=2500&pause=1000&color=F5B942&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+PIXEL+UNIVERSE;CREATING+IDEAS+INTO+REALITY;BUILDING+SOMETHING+EXTRAORDINARY;CODE.+CREATE.+REPEAT."/>
+
+<br/>
+
+`[ SYSTEM ONLINE ]` ` [ DEVELOPER MODE ]` ` [ VERSION 2026 ]`
 
 </div>
 
-<p align="center"><sub>The window shows the weather in Bandung, Indonesia right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub></p>
+---
 
-<p align="center">
-  <a href="https://github.com/Notatekuru">GitHub</a> ·
-  <a href="https://notate-portofolio.vercel.app/">Website</a> ·
-  <a href="https://www.instagram.com/hoshimi_sobanyah/">Instagram</a>
-</p>
+<div align="center">
 
-### <span style="color:#63c7a5">› ABOUT</span>
+## ▓▓ 01 — INITIALIZING PROFILE ▓▓
+
+</div>
+
+```text
+╔══════════════════════════════════════╗
+║          DEVELOPER PROFILE           ║
+╠══════════════════════════════════════╣
+║  NAME       : NOTATEKURU             ║
+║  CLASS      : CREATIVE DEVELOPER     ║
+║  STATUS     : EXPLORING              ║
+║  LOCATION   : DIGITAL UNIVERSE       ║
+║  OBJECTIVE  : BUILD SOMETHING GREAT  ║
+╚══════════════════════════════════════╝
+```
+
+### Hello, World! I'm Notatekuru.
+
+I'm a creative developer who enjoys exploring technology, programming, and digital creativity.
+
+I love transforming ideas into functional applications and experimenting with different technologies.
+
+```python
+class Notatekuru:
+
+    def __init__(self):
+        self.role = "Creative Developer"
+        self.interests = [
+            "Web Development",
+            "Software Engineering",
+            "Artificial Intelligence",
+            "Digital Design"
+        ]
+
+    def create(self):
+        return "Turning ideas into reality."
+
+developer = Notatekuru()
+```
+
+---
+
+<div align="center">
+
+## ▓▓ 02 — CONTRIBUTION UNIVERSE ▓▓
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:211408,100:704016&height=3&section=header"/>
+
+**MY GITHUB ACTIVITY**
+
+*Every contribution is another pixel in my journey.*
+
+</div>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Notatekuru&bg_color=110B06&color=F5B942&line=CC785C&point=FFD58A&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Notatekuru&show_icons=true&hide_border=true&bg_color=110B06&title_color=F5B942&icon_color=CC785C&text_color=E6C99A&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Notatekuru&layout=compact&hide_border=true&bg_color=110B06&title_color=F5B942&text_color=E6C99A"/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=Notatekuru&theme=dark&background=110B06&ring=F5B942&fire=CC785C&currStreakLabel=F5B942&hide_border=true"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ▓▓ 03 — DIGITAL INVENTORY ▓▓
+
+**TECHNOLOGIES I USE**
+
+*Tools are the pixels that build my digital world.*
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&theme=dark" />
+
+</div>
+
+---
+
+<div align="center">
+
+## ▓▓ 04 — PROJECT DIMENSION ▓▓
+
+**SELECTED PROJECTS**
+
+</div>
 
 <table>
 <tr>
-<td valign="middle">
+<td width="50%" valign="top">
 
-**SOBAA**
+### ◈ NOTATE PORTFOLIO
 
-Operating inside the Dark Room. Working on **NOTATE-PERSONA-3-RELOAD-PORTOFOLIO** right now.
+A personal developer portfolio showcasing projects and digital creativity.
 
-<sub>Bandung, Indonesia · Creative Developer · Technology Enthusiast</sub>
+[OPEN PORTFOLIO ↗](https://notate-portofolio.vercel.app/)
 
 </td>
-<td width="104" align="center" valign="middle">
-<img src="https://github.com/Notatekuru.png" width="82" alt="Notatekuru profile avatar" />
+<td width="50%" valign="top">
+
+### ◈ NOTATE PERSONA
+
+My personal GitHub portfolio repository and development playground.
+
+[OPEN REPOSITORY ↗](https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO)
+
 </td>
 </tr>
 </table>
 
+---
+
 <div align="center">
 
-[![Followers](https://img.shields.io/github/followers/Notatekuru?label=FOLLOWERS&style=for-the-badge&color=173d32&labelColor=101820)](https://github.com/Notatekuru?tab=followers)
-[![Repositories](https://img.shields.io/badge/REPOSITORIES-BROWSE-173d32?style=for-the-badge&labelColor=101820&logo=github)](https://github.com/Notatekuru?tab=repositories)
-[![Stars](https://img.shields.io/github/stars/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO?label=FEATURED%20STARS&style=for-the-badge&color=173d32&labelColor=101820)](https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO/stargazers)
+## ▓▓ 05 — DEVELOPMENT MATRIX ▓▓
+
+**MY CODING INTERESTS**
 
 </div>
 
-### <span style="color:#63c7a5">› PROJECTS</span>
+```text
+┌──────────────────────────────────────┐
+│                                      │
+│   [01] WEB DEVELOPMENT      ████████  │
+│   [02] CREATIVE CODING      ███████   │
+│   [03] SOFTWARE DEVELOPMENT ███████   │
+│   [04] ARTIFICIAL INTELLIGENCE █████  │
+│   [05] DIGITAL EXPERIMENTS  ████████  │
+│                                      │
+└──────────────────────────────────────┘
+```
 
-<table>
-<tr>
-<td width="100%">
+---
 
-<a href="https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO">
-<img src="https://img.shields.io/badge/NOTATE--PERSONA--3--RELOAD--PORTOFOLIO-OPEN%20PROJECT-263b24?style=for-the-badge&logo=github&logoColor=white" alt="Open NOTATE-PERSONA-3-RELOAD-PORTOFOLIO" />
+<div align="center">
+
+## ▓▓ 06 — CONNECTION PORTAL ▓▓
+
+**LET'S CONNECT**
+
+<a href="https://www.instagram.com/hoshimi_sobanyah/">
+<img src="https://img.shields.io/badge/INSTAGRAM-CC785C?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<sub>Portfolio project · Source code and project details</sub>
+<a href="https://github.com/Notatekuru">
+<img src="https://img.shields.io/badge/GITHUB-211408?style=for-the-badge&logo=github&logoColor=F5B942"/>
+</a>
 
-</td>
-</tr>
-</table>
+<a href="https://notate-portofolio.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-704016?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-### <span style="color:#63c7a5">› ACTIVITY</span>
+<br/><br/>
 
-<table>
-<tr>
-<td valign="middle">
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=15&duration=3000&pause=1000&color=F5B942&center=true&vCenter=true&width=500&lines=THANKS+FOR+VISITING;KEEP+BUILDING+YOUR+DIGITAL+WORLD;SEE+YOU+IN+THE+NEXT+COMMIT."/>
 
-**GitHub contribution activity**
+<br/>
 
-View the live contribution calendar, recent commits, and public activity on GitHub.
+### ░▒▓ YOU ARE PART OF THE JOURNEY ▓▒░
 
-<a href="https://github.com/Notatekuru">OPEN GITHUB PROFILE ↗</a>
-
-</td>
-</tr>
-</table>
-
-<p align="center"><sub>Pixel by pixel. Commit by commit. Always building.</sub></p>
-
-<div align="center">
-
-<!-- Animated capsule footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1677D2,55:0D2B52,100:071426&height=90&section=footer&animation=fadeIn" width="100%" alt="NOTATEKURU animated capsule footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CC785C,50:713D16,100:1A1008&height=130&section=footer&animation=fadeIn"/>
 
 </div>
