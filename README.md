@@ -1,62 +1,251 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=CC785C&height=180&section=header&text=NOTATEKURU&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Developer%20%7C%20Technology%20Enthusiast&descAlignY=60&descSize=15" width="100%" />
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=CC785C&center=true&vCenter=true&width=650&lines=Creative+Developer;Software+%26+Web+Developer;Technology+Enthusiast;Building+Ideas+Into+Reality;Welcome+to+Notatekuru!" alt="Typing SVG" />
+<!---->
 
 <br/>
 
-<a href="LICENSE"><img src="https://img.shields.io/badge/MIT%20License-CC785C?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License" /></a>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+notatekuru+%F0%9F%91%8B" width="100%" alt="Animated introduction with four rotating messages" />
+
+<br/>
+
+<a href="https://x.com/NOtatekuru"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://github.com/notatekuru"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
+<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=notatekuru&label=PROFILE+VIEWS&color=C59BFF&style=flat-square" alt="Profile views" />
 
 </div>
 
-### 👋 Introduction
+---
 
-Hello! I'm **Notatekuru**, a creative developer and technology enthusiast who enjoys exploring technology, building digital experiences, and turning ideas into reality.
+## 01. whoami
 
-I love learning new things, experimenting with software development, and creating projects that combine creativity and technology.
+```typescript
+const SOBAA = {
+  github: "@notatekuru",
+  role: "✏️ your role",
+  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
+  currently: "✏️ your currently",
+  interests: [
+    "Consumer Technology",
+    "AI & Creative Technology",
+    "3D Wearable Fashion",
+    "Onchain Products",
+    "Neurotechnology"
+  ],
+  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
+  philosophy: "Make useful things, then make them fun and fundable."
+};
+```
 
-### 🛠️ Skills & Technologies
+<em>✏️ A sentence about you and what you do.</em>
+
+<em>✏️ A sentence about you and what you do.</em>
+
+<em>✏️ A sentence about you and what you do.</em>
+
+> nobody owns a fox.
+
+---
+
+## 02. tech & tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&theme=dark" alt="Technology Stack" />
+
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,bash,git,github,vscode&perline=8&theme=dark" alt="Development tools" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/TypeScript-07050C?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-A66CCD?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Move-C59BFF?style=flat-square&logoColor=07050C" alt="Move" />
+<img src="https://img.shields.io/badge/HTML-07050C?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-A66CCD?style=flat-square&logo=css&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/Shell-C59BFF?style=flat-square&logo=gnubash&logoColor=07050C" alt="Shell" />
+<img src="https://img.shields.io/badge/SQL-07050C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+
+<br/><br/>
+
+<em>✏️ The tools you reach for, in a sentence.</em>
+
 </div>
 
+---
 
-###  Featured Projects
+## 03. things i've built
 
-| Project | Description | Category |
-|---|---|---|
-| [NOTATE PERSONA](https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO) | Personal portfolio website | Web Development |
-| TWS Lock Controller | TWS gesture-based Windows lock controller and interactive simulator | Python, HTML |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### GitHub Statistics
+### claude-cursor-tips-for-creatives
 
-<div align="center">
+<em>✏️ Say this in your own words.</em>
 
-<img src="https://streak-stats.demolab.com?user=Notatekuru&theme=dark&background=151515&ring=CC785C&fire=CC785C&currStreakLabel=CC785C&sideLabels=CC785C&dates=999999&border=CC785C" alt="GitHub Streak Stats" />
+No terminal required.
 
-</div>
+<em>✏️ Say this in your own words.</em>
 
-### Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Notatekuru">
-<img src="https://img.shields.io/badge/GitHub-Notatekuru-292524?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<a href="https://github.com/notatekuru?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://www.instagram.com/hoshimi_sobanyah/">
-<img src="https://img.shields.io/badge/Instagram-hoshimi__sobanyah-CC785C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+
+</td>
+<td width="50%" valign="top">
+
+### token-slayer
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<a href="https://github.com/notatekuru?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://notate-portofolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-D97736?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### qonnek
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<a href="https://github.com/notatekuru?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### STTH-buildathon
+
+<em>✏️ What you built and why it matters.</em>
+
+<em>✏️ What you built and why it matters.</em>
+
+<em>✏️ What you built and why it matters.</em>
+
+<a href="https://github.com/notatekuru?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
+
+<br/>
+
+**willow**
+
+<em>✏️ What you built and why it matters.</em>
+
+[Explore repository](https://github.com/notatekuru?tab=repositories)
+
+**Wal-site**
+
+<em>✏️ What you built and why it matters.</em>
+
+[Explore repository](https://github.com/notatekuru?tab=repositories)
+
+</details>
+
+---
+
+## 04. currently building
+
+<div align="center">
+
+### YAPPA
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
+
+<br/><br/>
+
+<a href="https://heyyappa.com">
+<img src="https://img.shields.io/badge/MEET_YAPPA-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa website" />
+</a>
+
+</div>
+
+---
+
+## 05. github activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=notatekuru&theme=github-dark&mode=dark" />
+  <img src="https://www.gitskins.com/api/section/stats?username=notatekuru&theme=github-dark&mode=dark" width="49%" alt="Mewtu GitHub statistics" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=notatekuru&theme=github-dark&mode=dark" />
+  <img src="https://www.gitskins.com/api/section/stack?username=notatekuru&theme=github-dark&mode=dark" width="49%" alt="Most used languages" />
+</picture>
+
+<br/><br/>
+
+<h3>MEWTU CONTRIBUTION TRAIL</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=notatekuru&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=notatekuru&theme=github-dark&mode=dark" />
+  <img alt="Baddie GitHub contribution snake" src="https://www.gitskins.com/api/section/heatmap?username=notatekuru&theme=github-dark&mode=dark" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=notatekuru&theme=default&hide_border=true&background=FFF8EF&ring=743C91&fire=A66CCD&currStreakLabel=743C91&sideLabels=3D0F3F&dates=743C91" />
+  <img src="https://streak-stats.demolab.com?user=notatekuru&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
+</picture>
+
+</div>
+
+---
+
+## 06. beyond github
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<div align="center">
+
+<a href="https://heyyappa.com">
+<img src="https://img.shields.io/badge/YAPPA-07050C?style=for-the-badge" />
+</a>
+<a href="https://junohauz.xyz">
+<img src="https://img.shields.io/badge/JUNOHAUZ-A66CCD?style=for-the-badge" />
+</a>
+<a href="https://luma.com/user/mews">
+<img src="https://img.shields.io/badge/EVENTS-C59BFF?style=for-the-badge" />
 </a>
 
 </div>
@@ -65,8 +254,29 @@ I love learning new things, experimenting with software development, and creatin
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=CC785C&height=100&section=footer" width="100%" />
+## 07. let's make something useful
 
-**Building Ideas Into Reality.**
+<em>✏️ Say this in your own words.</em>
+<em>✏️ Say this in your own words.</em>
+
+<br/>
+
+<!---->
+
+<br/>
+
+<a href="https://github.com/notatekuru">GitHub</a> · <a href="https://x.com/NOtatekuru">X</a>
+
+<br/><br/>
+
+<em>✏️ Say this in your own words.</em>
+
+<sub><em>✏️ Say this in your own words.</em> <!----> </sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
 
 </div>
+
+<p align="center"><sub>SOBAA · <a href="https://www.gitskins.com/readme-generator?template=community-not-your-average-readme-40hi">Not Your Average README</a> template by <a href="https://www.gitskins.com/creators/baddiecodes">@baddiecodes</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
