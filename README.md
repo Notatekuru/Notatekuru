@@ -31,7 +31,7 @@
 <br/>
 
 <table width="100%" border="0" cellpadding="10" cellspacing="0">
-<tr><td align="center" bgcolor="#100D09"><b>▣ QUANTUM.SECURE　/　IDENTITY TERMINAL</b> <sub>　ENCRYPTED CHANNEL: ESTABLISHED</sub></td></tr>
+<tr><td align="center"><img src="./assets/pixel-quantum-secure.svg" alt="Quantum Secure pixel boot header" width="100%" /></td></tr>
 <tr><td align="center">
 <table width="100%" cellpadding="5">
 <tr><td align="center" width="25%"><b>OPERATOR</b></td><td align="center"><b>NOTATEKURU (SOBAA)</b></td></tr>
