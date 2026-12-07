@@ -18,14 +18,14 @@
 <tr><td align="center">
 <div align="center">
 
-<a href="LICENSE"><img src="https://img.shields.io/badge/MIT_LICENSE-C58A38?style=for-the-badge&logo=opensourceinitiative&logoColor=080706&labelColor=241608" alt="MIT License" /></a>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=080706" alt="JavaScript" />
-<img src="https://img.shields.io/badge/GOOGLE_CLOUD-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-<img src="https://img.shields.io/badge/UNITY-FFFFFF?style=for-the-badge&logo=unity&logoColor=080706" alt="Unity" />
-<img src="https://img.shields.io/badge/EXPRESS.JS-777777?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+<a href="LICENSE"><img src="./assets/pixel-badge-mit.svg" alt="MIT License pixel badge" /></a>
+<img src="./assets/pixel-badge-python.svg" alt="Python pixel badge" />
+<img src="./assets/pixel-badge-html5.svg" alt="HTML5 pixel badge" />
+<img src="./assets/pixel-badge-css3.svg" alt="CSS3 pixel badge" />
+<img src="./assets/pixel-badge-javascript.svg" alt="JavaScript pixel badge" />
+<img src="./assets/pixel-badge-google-cloud.svg" alt="Google Cloud pixel badge" />
+<img src="./assets/pixel-badge-unity.svg" alt="Unity pixel badge" />
+<img src="./assets/pixel-badge-express.svg" alt="Express.js pixel badge" />
 
 </div>
 </td></tr>
