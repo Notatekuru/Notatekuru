@@ -1,15 +1,15 @@
  <div align="center">
 
 <!-- ANIMATED PIXEL ROOM HEADER -->
-<img src="./assets/notatekuru-pixel-room-blue.gif" width="100%" alt="Notatekuru Animated Blue Pixel Room" />
+<img src="https://raw.githubusercontent.com/Notatekuru/Notatekuru/main/assets/notatekuru-pixel-room-blue.gif" width="100%" alt="Notatekuru Animated Blue Pixel Room" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=22&pause=1000&color=63C7FF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+NOTATEKURU+%F0%9F%91%8B;Creative+Developer;Technology+Enthusiast;Building+Ideas+Into+Reality" width="100%" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=600&size=22&pause=1000&color=63C7FF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+NOTATEKURU+%F0%9F%91%8B;Creative+Developer;Technology+Enthusiast;Building+Ideas+Into+Reality" width="100%" alt="Animated introduction" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=299CFF&center=true&vCenter=true&width=900&height=45&lines=NOTATE-PERSONA-3-RELOAD-PORTOFOLIO;APLIKASI-GO-A-DO;EARBUDS-LOCKSCREEN-CONTROLLER;photobooth;Claude-BugHunter;OpenWA;zinc" width="100%" alt="Rotating project repository names" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=500&size=15&pause=1400&color=299CFF&center=true&vCenter=true&width=900&height=45&lines=NOTATE-PERSONA-3-RELOAD-PORTOFOLIO;APLIKASI-GO-A-DO;EARBUDS-LOCKSCREEN-CONTROLLER-;photobooth;Claude-BugHunter;OpenWA;zinc;syan-s-portfolio;open-bsp-api;ontopcommunity" width="100%" alt="Rotating project repository names" />
 
 <br/><br/>
 
@@ -43,7 +43,7 @@
 
 ---
 
-## 01. whoami
+## 01. 🟦 whoami
 
 ```typescript
 const NOTATEKURU = {
@@ -87,7 +87,7 @@ const NOTATEKURU = {
 
 ---
 
-## 02. tech & tools
+## 02. 🟦 tech & tools
 
 <div align="center">
 
@@ -108,7 +108,7 @@ const NOTATEKURU = {
 
 ---
 
-## 03. things i've built
+## 03. 🟦 things i've built
 
 <table>
 <tr>
@@ -210,13 +210,13 @@ An open-source project.
 
 ---
 
-## 04. currently building
+## 04. 🟦 currently building
 
 <div align="center">
 
 ### NOTATEKURU PROJECT SPACE
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1500&color=63C7FF&center=true&vCenter=true&width=800&height=60&lines=Creating+Digital+Experiences;Exploring+Creative+Technology;Developing+New+Ideas;Turning+Concepts+Into+Reality" alt="Currently building animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=600&size=18&pause=1500&color=63C7FF&center=true&vCenter=true&width=800&height=60&lines=Creating+Digital+Experiences;Exploring+Creative+Technology;Developing+New+Ideas;Turning+Concepts+Into+Reality" alt="Currently building animation" />
 
 <br/>
 
@@ -232,7 +232,7 @@ An open-source project.
 
 ---
 
-## 05. github activity
+## 05. 🟦 github activity
 
 <div align="center">
 
@@ -254,7 +254,7 @@ An open-source project.
 
 ---
 
-## 06. beyond github
+## 06. 🟦 beyond github
 
 I enjoy exploring the intersection of creativity and technology.
 
@@ -280,9 +280,9 @@ I'm always interested in learning, experimenting, and building new things.
 
 <div align="center">
 
-## 07. let's make something useful
+## 07. 🟦 let's make something useful
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=19&pause=1200&color=63C7FF&center=true&vCenter=true&width=750&height=50&lines=Thanks+for+visiting+my+profile!;Keep+creating.+Keep+building.;See+you+in+the+next+project!" alt="Closing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=600&size=19&pause=1200&color=63C7FF&center=true&vCenter=true&width=750&height=50&lines=Thanks+for+visiting+my+profile!;Keep+creating.+Keep+building.;See+you+in+the+next+project!" alt="Closing animation" />
 
 <br/><br/>
 
