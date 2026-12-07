@@ -1,4 +1,4 @@
-<!-- NOTATEKURU | PIXEL WRAPPED PROFILE -->
+<!-- NOTATEKURU | PIXEL WRAPPED PROFILE — AMBER BORDER EDITION -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:120B04,35:3B2108,70:9A5415,100:CC785C&height=190&section=header&text=NOTATEKURU&fontSize=48&fontColor=FFE08A&fontAlignY=38&animation=fadeIn&desc=CREATIVE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=12&descAlignY=60" width="100%"/>
@@ -13,6 +13,9 @@
 
 ---
 
+<table width="100%" border="1" bordercolor="#9A5415" cellpadding="14" cellspacing="0">
+<tr><td>
+
 <div align="center">
 
 ### ░▒▓ 01 — THE INTRO ▓▒░
@@ -25,7 +28,13 @@
 
 </div>
 
----
+</td></tr>
+</table>
+
+<br/>
+
+<table width="100%" border="1" bordercolor="#9A5415" cellpadding="14" cellspacing="0">
+<tr><td>
 
 <div align="center">
 
@@ -46,7 +55,13 @@
   <img src="https://streak-stats.demolab.com?user=Notatekuru&theme=dark&background=100A04&ring=F5B942&fire=CC785C&currStreakLabel=F5B942&sideLabels=EAD7B0&dates=BA9B6A&hide_border=true" width="75%" alt="GitHub contribution streak"/>
 </div>
 
----
+</td></tr>
+</table>
+
+<br/>
+
+<table width="100%" border="1" bordercolor="#9A5415" cellpadding="14" cellspacing="0">
+<tr><td>
 
 <div align="center">
 
@@ -60,7 +75,13 @@
 
 </div>
 
----
+</td></tr>
+</table>
+
+<br/>
+
+<table width="100%" border="1" bordercolor="#9A5415" cellpadding="14" cellspacing="0">
+<tr><td>
 
 <div align="center">
 
@@ -70,7 +91,7 @@
 
 </div>
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
 
@@ -95,7 +116,13 @@ The deployed portfolio experience: a place to explore my work, projects, and dev
   </tr>
 </table>
 
----
+</td></tr>
+</table>
+
+<br/>
+
+<table width="100%" border="1" bordercolor="#9A5415" cellpadding="14" cellspacing="0">
+<tr><td>
 
 <div align="center">
 
@@ -117,7 +144,13 @@ I'm **Notatekuru (SOBAA)** — a creative developer interested in building digit
 ╰────────────────────────────────────────────╯
 ```
 
----
+</td></tr>
+</table>
+
+<br/>
+
+<table width="100%" border="1" bordercolor="#9A5415" cellpadding="14" cellspacing="0">
+<tr><td>
 
 <div align="center">
 
@@ -138,6 +171,13 @@ I'm **Notatekuru (SOBAA)** — a creative developer interested in building digit
 <br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=9&duration=3000&pause=1000&color=F5B942&center=true&vCenter=true&width=600&height=40&lines=THANKS+FOR+VISITING;KEEP+BUILDING+YOUR+WORLD;SEE+YOU+IN+THE+NEXT+COMMIT" alt="Animated closing message"/>
+
+</div>
+
+</td></tr>
+</table>
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:CC785C,45:713D16,100:120B04&height=135&section=footer&animation=fadeIn" width="100%"/>
 
