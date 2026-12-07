@@ -65,7 +65,11 @@
 <tr><td align="center">
 <div align="center">
 
+<img src="./assets/pixel-streak-blink.svg?v=1" alt="Blinking amber pixel signal above GitHub streak stats" width="100%" />
+
 <img src="https://streak-stats.demolab.com?user=Notatekuru&theme=dark&background=0D0B08&ring=E7A13A&fire=E7A13A&currStreakLabel=E7A13A&sideLabels=E7A13A&dates=9A7546&hide_border=true" alt="GitHub Streak Stats" width="100%" />
+
+<img src="./assets/pixel-streak-blink.svg?v=1" alt="Blinking amber pixel signal below GitHub streak stats" width="100%" />
 
 
 </div>
