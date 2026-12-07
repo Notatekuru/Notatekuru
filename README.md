@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B0907,241506,8D541B&height=190&section=header&text=NOTATEKURU&fontSize=48&fontColor=E7A13A&animation=twinkling&fontAlignY=36&desc=PERSONAL%20SYSTEM%20INTERFACE%20%2F%2F%20ONLINE&descAlignY=58&descSize=13" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080706,50:241608,100:9A6428&height=190&section=header&text=NOTATEKURU&fontSize=48&fontColor=C58A38&animation=twinkling&fontAlignY=36&desc=PERSONAL%20SYSTEM%20INTERFACE%20%2F%2F%20ONLINE&descAlignY=58&descSize=13" width="100%" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=10&duration=2200&pause=700&color=E7A13A&center=true&vCenter=true&width=760&height=55&lines=%3E%3E+INITIALIZING+PIXEL+CORE...;%3E%3E+LOADING+CREATIVE+MODULES...;%3E%3E+SYSTEM+ONLINE+%E2%96%88;%3E%3E+WELCOME+TO+NOTATEKURU" alt="Animated pixel terminal intro" />
 
@@ -132,7 +132,7 @@ A TWS gesture-based Windows lock controller and interactive simulator.<br/><br/>
 
 <b><code>BUILD IDEAS. CONNECT SYSTEMS. CREATE THE FUTURE.</code></b>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8D541B,241506,0B0907&height=160&section=footer&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9A6428,50:241608,100:080706&height=160&section=footer&animation=twinkling" width="100%" />
 
 </font>
 </div>
