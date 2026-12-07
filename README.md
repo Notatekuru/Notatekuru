@@ -32,64 +32,29 @@
 
 <table width="100%" border="0" cellpadding="10" cellspacing="0">
 <tr><td align="center"><img src="./assets/pixel-quantum-secure.svg" alt="Quantum Secure pixel boot header" width="100%" /></td></tr>
-<tr><td align="center">
-<table width="100%" cellpadding="5">
-<tr><td align="center" width="25%"><b>OPERATOR</b></td><td align="center"><b>NOTATEKURU (SOBAA)</b></td></tr>
-<tr><td align="center"><b>ROLE</b></td><td align="center">CREATIVE DEVELOPER · TECHNOLOGY ENTHUSIAST</td></tr>
-<tr><td align="center"><b>FOCUS</b></td><td align="center">WEB DEVELOPMENT / SOFTWARE / AI / DIGITAL EXPERIENCE</td></tr>
-<tr><td align="center"><b>STATUS</b></td><td align="center"><code>LEARNING</code>　<code>BUILDING</code>　<code>EXPERIMENTING</code></td></tr>
-</table>
-
----
-
-**[ SYSTEM MESSAGE ]**
-
-HELLO! I'M **NOTATEKURU**, A CREATIVE DEVELOPER WHO ENJOYS EXPLORING TECHNOLOGY, BUILDING DIGITAL EXPERIENCES, AND TURNING IDEAS INTO REALITY.
-
-I LOVE LEARNING NEW THINGS, EXPERIMENTING WITH SOFTWARE DEVELOPMENT, AND CREATING PROJECTS THAT COMBINE CREATIVITY AND TECHNOLOGY.
-
-<sub>SYS.LOG // OPERATOR PROFILE LOADED SUCCESSFULLY</sub>
-</td></tr>
+<tr><td align="center"><img src="./assets/pixel-operator-profile.svg" alt="Pixel boot operator profile" width="100%" /></td></tr>
 </table>
 
 <br/>
 
 <table width="100%" border="0" cellpadding="10" cellspacing="0">
-<tr><td align="center" bgcolor="#100D09"><b>▣ RUNTIME.CS　/　TECH STACK MONITOR</b> <sub>　MODULES DETECTED</sub></td></tr>
+<tr><td align="center"><img src="./assets/pixel-runtime-monitor.svg" alt="Pixel boot runtime monitor" width="100%" /></td></tr>
 <tr><td align="center">
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&theme=dark" alt="Technology Stack" />
 
 </div>
-
-<sub> [OK] HTML　 [OK] CSS　 [OK] JAVASCRIPT　 [OK] PYTHON　 [OK] NODE.JS　 [OK] EXPRESS　 [OK] GIT　 [OK] GITHUB</sub>
 </td></tr>
 </table>
 
 <br/>
 
 <table width="100%" border="0" cellpadding="10" cellspacing="0">
-<tr><td align="center" bgcolor="#100D09"><b>▣ SIGNAL.MAP　/　PROJECT NETWORK</b> <sub>　ACTIVE NODES: 02</sub></td></tr>
+<tr><td align="center"><img src="./assets/pixel-signal-map.svg" alt="Pixel boot project network" width="100%" /></td></tr>
 <tr><td align="center">
-<table width="100%" cellpadding="8" cellspacing="4">
-<tr>
-<td align="center" width="50%" valign="top" bgcolor="#171109">
-<b>NODE_01 // NOTATE PERSONA</b><br/><br/>
-<sub>PERSONAL PORTFOLIO SYSTEM</sub><br/>
-A PERSONA 3 RELOAD-INSPIRED PORTFOLIO WITH AN INTERACTIVE MENU, PROJECT SHOWCASE, SKILLS, ABOUT, AND CONTACT SECTIONS.<br/><br/>
-<a href="https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO">[ OPEN REPOSITORY ]</a><br/>
-<a href="https://notate-portofolio.vercel.app/">[ LAUNCH LIVE SITE ]</a>
-</td>
-<td align="center" width="50%" valign="top" bgcolor="#171109">
-<b>NODE_02 // TWS LOCK CONTROLLER</b><br/><br/>
-<sub>DESKTOP UTILITY / INTERACTIVE SIMULATOR</sub><br/>
-A TWS GESTURE-BASED WINDOWS LOCK CONTROLLER AND INTERACTIVE SIMULATOR.<br/><br/>
-<code>PYTHON</code>　<code>HTML</code><br/>
-<sub>PROJECT NODE REGISTERED</sub>
-</td>
-</tr>
-</table>
+<a href="https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO">[ OPEN NODE_01 REPOSITORY ]</a>　
+<a href="https://notate-portofolio.vercel.app/">[ LAUNCH NODE_01 LIVE SITE ]</a>
 </td></tr>
 </table>
 
