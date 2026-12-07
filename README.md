@@ -1,111 +1,84 @@
 <div align="center">
 
 <!-- ANIMATED CAPSULE HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,45:0D2B52,100:1677D2&height=180&section=header&text=NOTATEKURU&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Creative%20Developer%20%7C%20Technology%20Enthusiast&descAlignY=58&descSize=14" width="100%" alt="Animated Notatekuru capsule header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,45:0D2B52,100:1677D2&height=125&section=header&text=NOTATEKURU&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Notatekuru animated capsule header" />
 
-<!-- PIXEL ROOM HERO -->
-<img src="https://raw.githubusercontent.com/Notatekuru/Notatekuru/main/assets/notatekuru-pixel-room-blue.gif" width="100%" alt="Notatekuru blue pixel room" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3200&pause=900&color=63C7FF&center=true&vCenter=true&width=650&height=38&lines=HELLO%2C+I'M+SOBAA;CREATIVE+DEVELOPER;BUILDING+IDEAS+INTO+REALITY" alt="Animated pixel introduction" />
-
-[GitHub](https://github.com/Notatekuru) · [Website](https://notate-portofolio.vercel.app/) · [Instagram](https://www.instagram.com/hoshimi_sobanyah/)
+<!-- PIXEL ROOM BANNER -->
+<img src="https://raw.githubusercontent.com/Notatekuru/Notatekuru/main/assets/notatekuru-pixel-room-blue.gif" width="100%" alt="Notatekuru pixel room" />
 
 </div>
 
----
+<p align="center"><sub>The window shows the workspace in Bandung, Indonesia. A small room for building ideas, exploring technology, and creating useful things.</sub></p>
 
-### <img src="https://img.shields.io/badge/%3E-ABOUT%20ME-123B2A?style=flat-square&labelColor=071426" />
+<p align="center">
+  <a href="https://github.com/Notatekuru">GitHub</a> ·
+  <a href="https://notate-portofolio.vercel.app/">Website</a> ·
+  <a href="https://x.com/">X</a>
+</p>
 
-I'm **SOBAA**, also known as **Notatekuru**. I enjoy exploring technology, creating digital experiences, and turning ideas into practical projects. Currently exploring software development, web technologies, and creative applications.
+### <span style="color:#63c7a5">› ABOUT</span>
 
-<details>
-<summary><b>▸ More about me</b></summary>
+<table>
+<tr>
+<td width="78%" valign="middle">
 
-- **Role:** Creative Developer
-- **Focus:** Software development, web development, AI, and interactive applications
-- **Tech:** HTML, CSS, JavaScript, Python, Node.js, and Express.js
-- **Tools:** Git, GitHub, VS Code, and Docker
-- **Motto:** Building Ideas Into Reality.
+**SOBAA**
 
-</details>
+Operating inside the Dark Room. Working on **NOTATE-PERSONA-3-RELOAD-PORTOFOLIO** right now.
 
----
+<sub>Creative Developer · Technology Enthusiast · Indonesia</sub>
 
-### <img src="https://img.shields.io/badge/%3E-TECH%20STACK-123B2A?style=flat-square&labelColor=071426" />
+</td>
+<td width="22%" align="center" valign="middle">
 
-<div align="center">
+<img src="https://github.com/Notatekuru.png" width="88" alt="Notatekuru profile avatar" />
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&theme=dark&perline=5" width="90%" alt="Technology stack" />
+</td>
+</tr>
+</table>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Notatekuru?label=FOLLOWERS&style=for-the-badge&color=173d32&labelColor=101820" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/Notatekuru?label=STARS&style=for-the-badge&color=173d32&labelColor=101820" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/repo-size/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO?label=FEATURED%20REPO&style=for-the-badge&color=173d32&labelColor=101820" alt="Featured repository size" />
+</p>
 
----
+### <span style="color:#63c7a5">› PROJECTS</span>
 
-### <img src="https://img.shields.io/badge/%3E-GITHUB%20OVERVIEW-123B2A?style=flat-square&labelColor=071426" />
-
-<div align="center">
-
-<a href="https://github.com/Notatekuru">
-<img src="https://github-readme-stats.vercel.app/api?username=Notatekuru&show_icons=true&hide_border=true&bg_color=0D1117&title_color=63C7A5&text_color=C9D1D9&icon_color=63C7A5&rank_icon=github" width="100%" alt="Notatekuru GitHub stats" />
-</a>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Notatekuru&layout=compact&hide_border=true&bg_color=0D1117&title_color=63C7A5&text_color=C9D1D9" width="100%" alt="Most used languages" />
-
-</div>
-
----
-
-### <img src="https://img.shields.io/badge/%3E-PROJECTS-123B2A?style=flat-square&labelColor=071426" />
-
-<div align="center">
+<table>
+<tr>
+<td width="100%">
 
 <a href="https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Notatekuru&repo=NOTATE-PERSONA-3-RELOAD-PORTOFOLIO&hide_border=true&bg_color=0D1117&title_color=63C7A5&text_color=C9D1D9&icon_color=63C7A5" width="100%" alt="NOTATE PERSONA project" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Notatekuru&repo=NOTATE-PERSONA-3-RELOAD-PORTOFOLIO&hide_border=true&bg_color=151b25&title_color=63c7a5&text_color=c9d1d9&icon_color=63c7a5" width="100%" alt="NOTATE-PERSONA-3-RELOAD-PORTOFOLIO" />
 </a>
 
-<a href="https://github.com/Notatekuru/APLIKASI-GO-A-DO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Notatekuru&repo=APLIKASI-GO-A-DO&hide_border=true&bg_color=0D1117&title_color=63C7A5&text_color=C9D1D9&icon_color=63C7A5" width="100%" alt="APLIKASI GO-A-DO project" />
-</a>
+</td>
+</tr>
+</table>
 
-<a href="https://github.com/Notatekuru/EARBUDS-LOCKSCREEN-CONTROLLER-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Notatekuru&repo=EARBUDS-LOCKSCREEN-CONTROLLER-&hide_border=true&bg_color=0D1117&title_color=63C7A5&text_color=C9D1D9&icon_color=63C7A5" width="100%" alt="Earbuds Lockscreen Controller project" />
-</a>
+### <span style="color:#63c7a5">› ACTIVITY</span>
 
-<a href="https://github.com/Notatekuru/photobooth">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Notatekuru&repo=photobooth&hide_border=true&bg_color=0D1117&title_color=63C7A5&text_color=C9D1D9&icon_color=63C7A5" width="100%" alt="Photobooth project" />
-</a>
+<table>
+<tr>
+<td width="68%" valign="middle">
 
-<a href="https://github.com/Notatekuru/Claude-BugHunter">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Notatekuru&repo=Claude-BugHunter&hide_border=true&bg_color=0D1117&title_color=63C7A5&text_color=C9D1D9&icon_color=63C7A5" width="100%" alt="Claude BugHunter project" />
-</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Notatekuru&bg_color=151b25&color=63c7a5&line=238b65&point=9be9a8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
 
-<a href="https://github.com/Notatekuru/OpenWA">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Notatekuru&repo=OpenWA&hide_border=true&bg_color=0D1117&title_color=63C7A5&text_color=C9D1D9&icon_color=63C7A5" width="100%" alt="OpenWA project" />
-</a>
+</td>
+<td width="32%" valign="middle">
 
-</div>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Notatekuru&hide_border=true&background=151b25&ring=63c7a5&fire=63c7a5&currStreakLabel=63c7a5&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" width="100%" alt="GitHub streak statistics" />
 
----
+</td>
+</tr>
+</table>
 
-### <img src="https://img.shields.io/badge/%3E-CONTRIBUTION%20ACTIVITY-123B2A?style=flat-square&labelColor=071426" />
+<p align="center"><sub>Pixel by pixel. Commit by commit. Always building.</sub></p>
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Notatekuru&bg_color=0d1117&color=63c7a5&line=238b65&point=9be9a8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=3000&pause=1000&color=63C7A5&center=true&vCenter=true&width=600&height=35&lines=THANKS+FOR+VISITING;KEEP+BUILDING+AND+CREATING" alt="Closing pixel animation" />
-
-**Let's build something meaningful.**
-
-<a href="https://github.com/Notatekuru">GitHub</a> · <a href="https://notate-portofolio.vercel.app/">Portfolio</a> · <a href="https://www.instagram.com/hoshimi_sobanyah/">Instagram</a>
 
 <!-- ANIMATED CAPSULE FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1677D2,55:0D2B52,100:071426&height=130&section=footer&animation=fadeIn" width="100%" alt="Animated Notatekuru capsule footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1677D2,55:0D2B52,100:071426&height=100&section=footer&animation=fadeIn" width="100%" alt="Notatekuru animated capsule footer" />
 
 </div>
