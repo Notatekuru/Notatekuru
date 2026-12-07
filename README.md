@@ -67,7 +67,6 @@
 
 <img src="https://streak-stats.demolab.com?user=Notatekuru&theme=dark&background=0D0B08&ring=E7A13A&fire=E7A13A&currStreakLabel=E7A13A&sideLabels=E7A13A&dates=9A7546&hide_border=true" alt="GitHub Streak Stats" width="100%" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=Notatekuru&show_icons=true&hide_border=true&bg_color=0D0B08&title_color=E7A13A&icon_color=E7A13A&text_color=C7B18F" alt="GitHub Statistics" width="100%" />
 
 </div>
 </td></tr>
