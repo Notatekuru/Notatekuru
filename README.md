@@ -1,17 +1,13 @@
-
-<!-- ===================================================== -->
-<!-- NOTATEKURU - PIXEL DEVELOPER UNIVERSE                 -->
-<!-- ===================================================== -->
-
+<!-- NOTATEKURU | PIXEL WRAPPED PROFILE -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1008,50:713D16,100:CC785C&height=190&section=header&text=NOTATEKURU&fontSize=55&fontColor=FFD58A&fontAlignY=38&animation=fadeIn&desc=CREATIVE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=12&descAlignY=60"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120B04,35:3B2108,70:9A5415,100:CC785C&height=190&section=header&text=NOTATEKURU&fontSize=48&fontColor=FFE08A&fontAlignY=38&animation=fadeIn&desc=CREATIVE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=12&descAlignY=60" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=16&duration=2500&pause=1000&color=F5B942&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+PIXEL+UNIVERSE;CREATING+IDEAS+INTO+REALITY;BUILDING+SOMETHING+EXTRAORDINARY;CODE.+CREATE.+REPEAT."/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2800&pause=900&color=F5B942&center=true&vCenter=true&width=650&height=45&lines=LOADING+NOTATEKURU...;WELCOME+TO+MY+PIXEL+WORLD;CODE.+CREATE.+REPEAT." alt="Animated pixel-style introduction"/>
 
 <br/>
 
-`[ SYSTEM ONLINE ]` ` [ DEVELOPER MODE ]` ` [ VERSION 2026 ]`
+`[ PROFILE LOADED ]` &nbsp; `[ BUILDING IN PUBLIC ]`
 
 </div>
 
@@ -19,69 +15,13 @@
 
 <div align="center">
 
-## ▓▓ 01 — INITIALIZING PROFILE ▓▓
+### ░▒▓ 01 — THE INTRO ▓▒░
 
-</div>
+**A YEAR MADE OF PIXELS**
 
-```text
-╔══════════════════════════════════════╗
-║          DEVELOPER PROFILE           ║
-╠══════════════════════════════════════╣
-║  NAME       : NOTATEKURU             ║
-║  CLASS      : CREATIVE DEVELOPER     ║
-║  STATUS     : EXPLORING              ║
-║  LOCATION   : DIGITAL UNIVERSE       ║
-║  OBJECTIVE  : BUILD SOMETHING GREAT  ║
-╚══════════════════════════════════════╝
-```
+*Every commit is one more block in the journey.*
 
-### Hello, World! I'm Notatekuru.
-
-I'm a creative developer who enjoys exploring technology, programming, and digital creativity.
-
-I love transforming ideas into functional applications and experimenting with different technologies.
-
-```python
-class Notatekuru:
-
-    def __init__(self):
-        self.role = "Creative Developer"
-        self.interests = [
-            "Web Development",
-            "Software Engineering",
-            "Artificial Intelligence",
-            "Digital Design"
-        ]
-
-    def create(self):
-        return "Turning ideas into reality."
-
-developer = Notatekuru()
-```
-
----
-
-<div align="center">
-
-## ▓▓ 02 — CONTRIBUTION UNIVERSE ▓▓
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:211408,100:704016&height=3&section=header"/>
-
-**MY GITHUB ACTIVITY**
-
-*Every contribution is another pixel in my journey.*
-
-</div>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Notatekuru&bg_color=110B06&color=F5B942&line=CC785C&point=FFD58A&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Notatekuru&show_icons=true&hide_border=true&bg_color=110B06&title_color=F5B942&icon_color=CC785C&text_color=E6C99A&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Notatekuru&layout=compact&hide_border=true&bg_color=110B06&title_color=F5B942&text_color=E6C99A"/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Notatekuru&theme=dark&background=110B06&ring=F5B942&fire=CC785C&currStreakLabel=F5B942&hide_border=true"/>
+<img src="https://ghchart.rshah.org/F5B942/Notatekuru" alt="Notatekuru GitHub contribution calendar" width="100%"/>
 
 </div>
 
@@ -89,15 +29,34 @@ developer = Notatekuru()
 
 <div align="center">
 
-## ▓▓ 03 — DIGITAL INVENTORY ▓▓
+### ░▒▓ 02 — CONTRIBUTION STATS ▓▒░
 
-**TECHNOLOGIES I USE**
+*Live GitHub activity — automatically updated by the stats services.*
 
-*Tools are the pixels that build my digital world.*
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Notatekuru&bg_color=100A04&color=F5B942&line=CC785C&point=FFE08A&area=true&area_color=713D16&hide_border=true&custom_title=WHERE%20THE%20COMMITS%20WENT" width="100%" alt="GitHub contribution activity graph"/>
 
-<br/>
+</div>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&theme=dark" />
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Notatekuru&show_icons=true&hide_border=true&bg_color=100A04&title_color=F5B942&icon_color=CC785C&text_color=EAD7B0&rank_icon=github" height="165" alt="GitHub profile statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Notatekuru&layout=compact&hide_border=true&bg_color=100A04&title_color=F5B942&text_color=EAD7B0" height="165" alt="Most used programming languages"/>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Notatekuru&theme=dark&background=100A04&ring=F5B942&fire=CC785C&currStreakLabel=F5B942&sideLabels=EAD7B0&dates=BA9B6A&hide_border=true" width="75%" alt="GitHub contribution streak"/>
+</div>
+
+---
+
+<div align="center">
+
+### ░▒▓ 03 — WHAT I BUILD WITH ▓▒░
+
+**DIGITAL INVENTORY**
+
+*The tools behind the pixels.*
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&theme=dark" alt="HTML, CSS, JavaScript, Python, Node.js, Express, Git, GitHub, VS Code and Docker"/>
 
 </div>
 
@@ -105,85 +64,81 @@ developer = Notatekuru()
 
 <div align="center">
 
-## ▓▓ 04 — PROJECT DIMENSION ▓▓
+### ░▒▓ 04 — PROJECT DIMENSION ▓▒░
 
-**SELECTED PROJECTS**
+**WHERE IDEAS BECOME PROJECTS**
 
 </div>
 
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
-### ◈ NOTATE PORTFOLIO
+**01 / NOTATE PERSONA 3 RELOAD PORTFOLIO**
 
-A personal developer portfolio showcasing projects and digital creativity.
-
-[OPEN PORTFOLIO ↗](https://notate-portofolio.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ NOTATE PERSONA
-
-My personal GitHub portfolio repository and development playground.
+An interactive, desktop-oriented portfolio inspired by the visual language of *Persona 3 Reload*, with animated menu screens, project panels, skills, and custom visual effects.
 
 [OPEN REPOSITORY ↗](https://github.com/Notatekuru/NOTATE-PERSONA-3-RELOAD-PORTOFOLIO)
 
+[VIEW LIVE PORTFOLIO ↗](https://notate-portofolio.vercel.app/)
+
 </td>
-</tr>
+    <td width="50%" valign="top">
+
+**02 / NOTATE PORTFOLIO — LIVE**
+
+The deployed portfolio experience: a place to explore my work, projects, and developer profile.
+
+[OPEN WEBSITE ↗](https://notate-portofolio.vercel.app/)
+
+</td>
+  </tr>
 </table>
 
 ---
 
 <div align="center">
 
-## ▓▓ 05 — DEVELOPMENT MATRIX ▓▓
+### ░▒▓ 05 — DEVELOPER PROFILE ▓▒░
 
-**MY CODING INTERESTS**
+**A LITTLE ABOUT ME**
 
 </div>
 
+I'm **Notatekuru (SOBAA)** — a creative developer interested in building digital experiences, exploring technology, and turning ideas into working projects.
+
 ```text
-┌──────────────────────────────────────┐
-│                                      │
-│   [01] WEB DEVELOPMENT      ████████  │
-│   [02] CREATIVE CODING      ███████   │
-│   [03] SOFTWARE DEVELOPMENT ███████   │
-│   [04] ARTIFICIAL INTELLIGENCE █████  │
-│   [05] DIGITAL EXPERIMENTS  ████████  │
-│                                      │
-└──────────────────────────────────────┘
+╭────────────────────────────────────────────╮
+│  USER       NOTATEKURU                      │
+│  ROLE       CREATIVE DEVELOPER              │
+│  INTEREST   WEB • SOFTWARE • AI • DESIGN    │
+│  MINDSET    LEARN / BUILD / IMPROVE         │
+│  STATUS     ALWAYS CREATING                 │
+╰────────────────────────────────────────────╯
 ```
 
 ---
 
 <div align="center">
 
-## ▓▓ 06 — CONNECTION PORTAL ▓▓
+### ░▒▓ 06 — CONNECTION PORTAL ▓▒░
 
 **LET'S CONNECT**
 
-<a href="https://www.instagram.com/hoshimi_sobanyah/">
-<img src="https://img.shields.io/badge/INSTAGRAM-CC785C?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
 <a href="https://github.com/Notatekuru">
-<img src="https://img.shields.io/badge/GITHUB-211408?style=for-the-badge&logo=github&logoColor=F5B942"/>
+  <img src="https://img.shields.io/badge/GITHUB-211408?style=for-the-badge&logo=github&logoColor=F5B942" alt="GitHub"/>
 </a>
-
+<a href="https://www.instagram.com/hoshimi_sobanyah/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-CC785C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
 <a href="https://notate-portofolio.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-704016?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PORTFOLIO-704016?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=15&duration=3000&pause=1000&color=F5B942&center=true&vCenter=true&width=500&lines=THANKS+FOR+VISITING;KEEP+BUILDING+YOUR+DIGITAL+WORLD;SEE+YOU+IN+THE+NEXT+COMMIT."/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=9&duration=3000&pause=1000&color=F5B942&center=true&vCenter=true&width=600&height=40&lines=THANKS+FOR+VISITING;KEEP+BUILDING+YOUR+WORLD;SEE+YOU+IN+THE+NEXT+COMMIT" alt="Animated closing message"/>
 
-<br/>
-
-### ░▒▓ YOU ARE PART OF THE JOURNEY ▓▒░
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CC785C,50:713D16,100:1A1008&height=130&section=footer&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CC785C,45:713D16,100:120B04&height=135&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
