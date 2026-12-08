@@ -1,1 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="126" viewBox="0 0 1100 126" role="img"><g opacity="0"><animate attributeName="opacity" values="0;1" begin="4s" dur=".9s" fill="freeze"/><defs><filter id="g"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="c"><rect x="8" y="5" width="1084" height="116"/></clipPath></defs><rect width="1100" height="126" fill="#080706"/><path d="M8 5H1092V11H1098V115H1092V121H8V115H2V11H8Z" fill="#241608"/><rect x="14" y="11" width="1072" height="104" fill="#100D09"/><path d="M8 5H1092V11H1098V115H1092V121H8V115H2V11H8Z" fill="none" stroke="#C58A38" stroke-width="2" filter="url(#g)"><animate attributeName="stroke-opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/></path><g clip-path="url(#c)"><rect x="14" y="-8" width="1072" height="8" fill="#E7A13A" opacity=".2"><animate attributeName="y" values="-8;126" dur="3s" repeatCount="indefinite"/></rect></g><text x="42" y="48" fill="#9A6428" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="3">RUNTIME.CS // TECH STACK MONITOR</text><text x="42" y="84" fill="#F0C477" font-family="monospace" font-size="21" font-weight="bold" letter-spacing="1">MODULES DETECTED / HTML · CSS · JAVASCRIPT · PYTHON · NODE.JS · EXPRESS · GIT · GITHUB</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-label="Amber pixel contribution city for Notatekuru">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080706"/><stop offset=".55" stop-color="#241608"/><stop offset="1" stop-color="#080706"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#E7A13A" stop-opacity=".32"/><stop offset="1" stop-color="#E7A13A" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0C477"/><stop offset=".55" stop-color="#E7A13A"/><stop offset="1" stop-color="#9A6428"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9A6428" stroke-opacity=".13" stroke-width="1"/></pattern>
+</defs>
+<style>
+#city .orb{animation:float 9s ease-in-out infinite alternate}
+#city .orb2{animation:float2 11s ease-in-out infinite alternate}
+#city .pulse{animation:pulse 2.6s ease-in-out infinite}
+#city .tower{animation:rise .8s ease-out both}
+#city .tower:nth-of-type(2){animation-delay:.12s} #city .tower:nth-of-type(3){animation-delay:.24s}
+@keyframes float{to{transform:translate(25px,-13px);opacity:.8}}
+@keyframes float2{to{transform:translate(-20px,12px);opacity:.65}}
+@keyframes pulse{50%{opacity:.42}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+</style>
+<g id="city">
+ <rect width="860" height="420" rx="20" fill="url(#bg)"/>
+ <rect x="12" y="12" width="836" height="396" rx="14" fill="url(#grid)" stroke="#9A6428" stroke-opacity=".7"/>
+ <circle class="orb" cx="180" cy="155" r="150" fill="url(#aura)"/>
+ <circle class="orb2" cx="690" cy="210" r="180" fill="url(#aura)"/>
+ <path d="M32 75H828" stroke="#C58A38" stroke-opacity=".55" stroke-dasharray="4 8"/>
+ <text x="48" y="48" fill="#F0C477" font-family="monospace" font-size="19" font-weight="bold" letter-spacing="4" filter="url(#glow)">CONTRIBUTION CITY</text>
+ <text x="48" y="66" fill="#9A6428" font-family="monospace" font-size="10" letter-spacing="2">RUNTIME.CS // ACTIVITY LANDSCAPE</text>
+ <g font-family="monospace">
+  <text x="650" y="43" fill="#9A6428" font-size="10" letter-spacing="1.5">OPERATOR</text>
+  <text x="650" y="60" fill="#F0C477" font-size="13" font-weight="bold">@NOTATEKURU</text>
+ </g>
+ <!-- isometric city ground -->
+ <path d="M430 112L790 285L430 390L70 285Z" fill="#100D09" stroke="#9A6428" stroke-opacity=".65"/>
+ <path d="M430 112L430 390M70 285L790 285M160 242L520 365M250 199L610 322M340 155L700 278M700 242L340 365M610 199L250 322M520 155L160 278" stroke="#9A6428" stroke-opacity=".25" fill="none"/>
+ <!-- city buildings: each tower is assembled from isometric faces -->
+ <g class="tower">
+  <path d="M160 226l38-22 38 22-38 22z" fill="#F0C477"/><path d="M160 226v-56l38-22v56z" fill="#9A6428"/><path d="M198 148l38 22v56l-38-22z" fill="#C58A38"/>
+  <path d="M171 181l8-5v8l-8 5z M188 171l8-5v8l-8 5z M171 201l8-5v8l-8 5z M188 191l8-5v8l-8 5z" fill="#F0C477"/>
+ </g>
+ <g class="tower">
+  <path d="M248 260l45-26 45 26-45 26z" fill="#F0C477"/><path d="M248 260v-91l45-26v91z" fill="#9A6428"/><path d="M293 143l45 26v91l-45-26z" fill="#C58A38"/>
+  <path d="M261 187l10-6v11l-10 6z M281 176l10-6v11l-10 6z M261 213l10-6v11l-10 6z M281 202l10-6v11l-10 6z M261 239l10-6v11l-10 6z" fill="#F0C477"/>
+ </g>
+ <g class="tower">
+  <path d="M360 218l52-30 52 30-52 30z" fill="#F0C477"/><path d="M360 218v-104l52-30v104z" fill="#9A6428"/><path d="M412 84l52 30v104l-52-30z" fill="#C58A38"/>
+  <path d="M374 145l11-7v13l-11 7z M397 132l11-7v13l-11 7z M374 176l11-7v13l-11 7z M397 163l11-7v13l-11 7z M374 207l11-7v13l-11 7z" fill="#F0C477"/>
+ </g>
+ <g class="tower">
+  <path d="M500 264l42-24 42 24-42 24z" fill="#F0C477"/><path d="M500 264v-78l42-24v78z" fill="#9A6428"/><path d="M542 162l42 24v78l-42-24z" fill="#C58A38"/>
+  <path d="M512 202l9-5v10l-9 5z M531 191l9-5v10l-9 5z M512 228l9-5v10l-9 5z M531 217l9-5v10l-9 5z" fill="#F0C477"/>
+ </g>
+ <g class="tower">
+  <path d="M610 230l35-20 35 20-35 20z" fill="#F0C477"/><path d="M610 230v-58l35-20v58z" fill="#9A6428"/><path d="M645 152l35 20v58l-35-20z" fill="#C58A38"/>
+  <path d="M620 180l8-5v9l-8 5z M638 170l8-5v9l-8 5z M620 204l8-5v9l-8 5z" fill="#F0C477"/>
+ </g>
+ <!-- pixel roads and signals -->
+ <g fill="#E7A13A" filter="url(#glow)"><rect x="430" y="294" width="7" height="7"/><rect x="448" y="303" width="5" height="5"/><rect x="466" y="312" width="7" height="7"/><rect x="390" y="314" width="5" height="5"/><rect x="372" y="323" width="7" height="7"/></g>
+ <path d="M48 335H812" stroke="#9A6428" stroke-opacity=".5"/>
+ <g font-family="monospace">
+  <text x="48" y="365" fill="#9A6428" font-size="10" letter-spacing="1.5">ANNUAL CONTRIBUTIONS</text>
+  <text x="48" y="393" fill="#F0C477" font-size="25" font-weight="bold" filter="url(#glow)">200</text>
+  <text x="205" y="365" fill="#9A6428" font-size="10" letter-spacing="1.5">ACTIVE DAYS</text>
+  <text x="205" y="393" fill="#F0C477" font-size="25" font-weight="bold">19</text>
+  <text x="350" y="365" fill="#9A6428" font-size="10" letter-spacing="1.5">BUSIEST DAY</text>
+  <text x="350" y="393" fill="#F0C477" font-size="25" font-weight="bold">86</text>
+  <text x="650" y="370" fill="#9A6428" font-size="10" letter-spacing="1">3D ACTIVITY VIEW</text>
+  <text x="650" y="392" fill="#E7A13A" font-size="11" class="pulse">● LIVE CITY</text>
+ </g>
+ <path d="M28 20h14v4H28z M28 20v14h4V20 M818 20h14v4h-14z M828 20v14h4V20 M28 386h14v4H28z M28 376v14h4v-14 M818 386h14v4h-14z M828 376v14h4v-14" fill="#E7A13A"/>
+</g></svg>
