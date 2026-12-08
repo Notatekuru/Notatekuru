@@ -1,1 +1,91 @@
-'''
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-label="Animated amber pixel contribution city for Notatekuru">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080706"/><stop offset=".55" stop-color="#241608"/><stop offset="1" stop-color="#080706"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#E7A13A" stop-opacity=".32"/><stop offset="1" stop-color="#E7A13A" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0C477"/><stop offset=".55" stop-color="#E7A13A"/><stop offset="1" stop-color="#9A6428"/></linearGradient>
+ <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#E7A13A" stop-opacity="0"/><stop offset=".5" stop-color="#F0C477" stop-opacity=".55"/><stop offset="1" stop-color="#E7A13A" stop-opacity="0"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="10"/></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9A6428" stroke-opacity=".13" stroke-width="1"/></pattern>
+</defs>
+<style>
+#city .aura-orb-a{animation:floatA 9s ease-in-out infinite}
+#city .aura-orb-b{animation:floatB 11s ease-in-out infinite 1.1s}
+#city .aura-orb-c{animation:floatC 13s ease-in-out infinite .6s}
+#city .aura-ring{animation:ring 8s ease-in-out infinite}
+#city .aura-ring-b{animation:ring 10s ease-in-out infinite 1.6s}
+#city .tower{opacity:0;transform-box:fill-box;transform-origin:center bottom;animation:rise 850ms cubic-bezier(.2,.8,.2,1) forwards}
+#city .tower-1{animation-delay:180ms} #city .tower-2{animation-delay:420ms}
+#city .tower-3{animation-delay:660ms} #city .tower-4{animation-delay:900ms}
+#city .tower-5{animation-delay:1140ms}
+#city .window{animation:windowBlink 3.4s steps(2,end) infinite}
+#city .window:nth-child(2n){animation-delay:.7s}
+#city .window:nth-child(3n){animation-delay:1.3s}
+#city .road-lights{stroke-dasharray:5 13;animation:roadFlow 7s linear infinite}
+#city .scanline{animation:scan 5.8s ease-in-out infinite}
+#city .pulse{animation:pulse 2.2s ease-in-out infinite}
+#city .stat{opacity:0;animation:chipIn 650ms ease-out forwards}
+#city .stat-1{animation-delay:1.25s} #city .stat-2{animation-delay:1.48s}
+#city .stat-3{animation-delay:1.71s} #city .stat-4{animation-delay:1.94s}
+#city .cursor{animation:cursor 1.1s step-end infinite}
+#city .spark{animation:spark 2.8s ease-in-out infinite}
+#city .spark:nth-child(2n){animation-delay:1.1s}
+@keyframes floatA{0%,100%{transform:translate(0,0);opacity:.58}50%{transform:translate(28px,-20px);opacity:.9}}
+@keyframes floatB{0%,100%{transform:translate(0,0);opacity:.42}50%{transform:translate(-24px,18px);opacity:.75}}
+@keyframes floatC{0%,100%{transform:translate(0,0) scale(1);opacity:.34}50%{transform:translate(18px,-12px) scale(1.18);opacity:.66}}
+@keyframes ring{0%,100%{opacity:.06}50%{opacity:.25}}
+@keyframes rise{from{opacity:0;transform:translateY(22px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes windowBlink{0%,70%,100%{opacity:.9}35%{opacity:.18}}
+@keyframes roadFlow{to{stroke-dashoffset:-180}}
+@keyframes scan{0%,100%{transform:translateY(0);opacity:0}15%,80%{opacity:.45}50%{transform:translateY(250px);opacity:.18}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes chipIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes cursor{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes spark{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.3)}}
+</style>
+<g id="city">
+ <rect width="860" height="420" rx="20" fill="url(#bg)"/>
+ <rect x="12" y="12" width="836" height="396" rx="14" fill="url(#grid)" stroke="#9A6428" stroke-opacity=".7"/>
+ <circle class="aura-orb-a" cx="180" cy="155" r="150" fill="url(#aura)"/>
+ <circle class="aura-orb-b" cx="690" cy="210" r="180" fill="url(#aura)"/>
+ <circle class="aura-orb-c" cx="440" cy="210" r="115" fill="url(#aura)" opacity=".5"/>
+ <ellipse class="aura-ring" cx="430" cy="250" rx="310" ry="130" fill="none" stroke="#E7A13A" stroke-width="1.2" stroke-dasharray="3 12"/>
+ <ellipse class="aura-ring-b" cx="430" cy="250" rx="260" ry="105" fill="none" stroke="#F0C477" stroke-width="1" stroke-dasharray="2 16"/>
+ <path d="M32 75H828" stroke="#C58A38" stroke-opacity=".55" stroke-dasharray="4 8"/>
+ <text x="48" y="48" fill="#F0C477" font-family="monospace" font-size="19" font-weight="bold" letter-spacing="4" filter="url(#glow)">CONTRIBUTION CITY</text>
+ <text x="48" y="66" fill="#9A6428" font-family="monospace" font-size="10" letter-spacing="2">RUNTIME.CS // ACTIVITY LANDSCAPE</text>
+ <g font-family="monospace"><text x="650" y="43" fill="#9A6428" font-size="10" letter-spacing="1.5">OPERATOR</text><text x="650" y="60" fill="#F0C477" font-size="13" font-weight="bold">@NOTATEKURU</text><rect class="pulse" x="809" y="51" width="5" height="5" fill="#E7A13A"/></g>
+ <path d="M430 112L790 285L430 390L70 285Z" fill="#100D09" stroke="#9A6428" stroke-opacity=".65"/>
+ <path d="M430 112L430 390M70 285L790 285M160 242L520 365M250 199L610 322M340 155L700 278M700 242L340 365M610 199L250 322M520 155L160 278" stroke="#9A6428" stroke-opacity=".25" fill="none"/>
+ <g class="tower tower-1">
+  <path d="M160 226l38-22 38 22-38 22z" fill="#F0C477"/><path d="M160 226v-56l38-22v56z" fill="#9A6428"/><path d="M198 148l38 22v56l-38-22z" fill="#C58A38"/>
+  <path class="window" d="M171 181l8-5v8l-8 5z M188 171l8-5v8l-8 5z M171 201l8-5v8l-8 5z M188 191l8-5v8l-8 5z" fill="#F0C477"/>
+ </g>
+ <g class="tower tower-2">
+  <path d="M248 260l45-26 45 26-45 26z" fill="#F0C477"/><path d="M248 260v-91l45-26v91z" fill="#9A6428"/><path d="M293 143l45 26v91l-45-26z" fill="#C58A38"/>
+  <path class="window" d="M261 187l10-6v11l-10 6z M281 176l10-6v11l-10 6z M261 213l10-6v11l-10 6z M281 202l10-6v11l-10 6z M261 239l10-6v11l-10 6z" fill="#F0C477"/>
+ </g>
+ <g class="tower tower-3">
+  <path d="M360 218l52-30 52 30-52 30z" fill="#F0C477"/><path d="M360 218v-104l52-30v104z" fill="#9A6428"/><path d="M412 84l52 30v104l-52-30z" fill="#C58A38"/>
+  <path class="window" d="M374 145l11-7v13l-11 7z M397 132l11-7v13l-11 7z M374 176l11-7v13l-11 7z M397 163l11-7v13l-11 7z M374 207l11-7v13l-11 7z" fill="#F0C477"/>
+ </g>
+ <g class="tower tower-4">
+  <path d="M500 264l42-24 42 24-42 24z" fill="#F0C477"/><path d="M500 264v-78l42-24v78z" fill="#9A6428"/><path d="M542 162l42 24v78l-42-24z" fill="#C58A38"/>
+  <path class="window" d="M512 202l9-5v10l-9 5z M531 191l9-5v10l-9 5z M512 228l9-5v10l-9 5z M531 217l9-5v10l-9 5z" fill="#F0C477"/>
+ </g>
+ <g class="tower tower-5">
+  <path d="M610 230l35-20 35 20-35 20z" fill="#F0C477"/><path d="M610 230v-58l35-20v58z" fill="#9A6428"/><path d="M645 152l35 20v58l-35-20z" fill="#C58A38"/>
+  <path class="window" d="M620 180l8-5v9l-8 5z M638 170l8-5v9l-8 5z M620 204l8-5v9l-8 5z" fill="#F0C477"/>
+ </g>
+ <path class="road-lights" d="M310 300L430 357L550 300" fill="none" stroke="#E7A13A" stroke-width="2" opacity=".7" filter="url(#glow)"/>
+ <g fill="#E7A13A" filter="url(#glow)"><rect class="spark" x="430" y="294" width="7" height="7"/><rect class="spark" x="448" y="303" width="5" height="5"/><rect class="spark" x="466" y="312" width="7" height="7"/><rect class="spark" x="390" y="314" width="5" height="5"/><rect class="spark" x="372" y="323" width="7" height="7"/></g>
+ <rect class="scanline" x="28" y="88" width="804" height="2" fill="url(#scan)" filter="url(#softGlow)"/>
+ <path d="M48 335H812" stroke="#9A6428" stroke-opacity=".5"/>
+ <g font-family="monospace">
+  <g class="stat stat-1"><text x="48" y="365" fill="#9A6428" font-size="10" letter-spacing="1.5">ANNUAL CONTRIBUTIONS</text><text x="48" y="393" fill="#F0C477" font-size="25" font-weight="bold" filter="url(#glow)">200</text></g>
+  <g class="stat stat-2"><text x="205" y="365" fill="#9A6428" font-size="10" letter-spacing="1.5">ACTIVE DAYS</text><text x="205" y="393" fill="#F0C477" font-size="25" font-weight="bold">19</text></g>
+  <g class="stat stat-3"><text x="350" y="365" fill="#9A6428" font-size="10" letter-spacing="1.5">BUSIEST DAY</text><text x="350" y="393" fill="#F0C477" font-size="25" font-weight="bold">86</text></g>
+  <g class="stat stat-4"><text x="650" y="370" fill="#9A6428" font-size="10" letter-spacing="1">3D ACTIVITY VIEW</text><text x="650" y="392" fill="#E7A13A" font-size="11" class="pulse">● LIVE CITY<tspan class="cursor">_</tspan></text></g>
+ </g>
+ <path d="M28 20h14v4H28z M28 20v14h4V20 M818 20h14v4h-14z M828 20v14h4V20 M28 386h14v4H28z M28 376v14h4v-14 M818 386h14v4h-14z M828 376v14h4v-14" fill="#E7A13A"/>
+</g></svg>
