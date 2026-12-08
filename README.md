@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=10&duration=2200&pause=700&color=E7A13A&center=true&vCenter=true&width=760&height=55&lines=%3E%3E+INITIALIZING+PIXEL+CORE...;%3E%3E+LOADING+CREATIVE+MODULES...;%3E%3E+SYSTEM+ONLINE+%E2%96%88;%3E%3E+WELCOME+TO+NOTATEKURU" alt="Animated pixel terminal intro" />
 
+[▶ START SYSTEM BOOT + SOUND](https://notatekuru-system-boot.vercel.app/)
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B0907&height=8&section=header" width="100%" />
 
 <img src="./assets/pixel-matrix-top.svg?v=3" alt="Amber and bronze system boot text fading into animated pixel squares" width="100%" />
