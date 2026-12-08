@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=10&duration=2200&pause=700&color=E7A13A&center=true&vCenter=true&width=760&height=55&lines=%3E%3E+INITIALIZING+PIXEL+CORE...;%3E%3E+LOADING+CREATIVE+MODULES...;%3E%3E+SYSTEM+ONLINE+%E2%96%88;%3E%3E+WELCOME+TO+NOTATEKURU" alt="Animated pixel terminal intro" />
 
-[▶ START SYSTEM BOOT + SOUND](https://notatekuru-system-boot.vercel.app/)
+<!-- SYSTEM BOOT VISUALS RUN INLINE; GitHub README does not support embedded audio playback. -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B0907&height=8&section=header" width="100%" />
 
