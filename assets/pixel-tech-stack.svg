@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Amber pixel technology modules: HTML, CSS, JavaScript, Python, Node.js, Express, Git, GitHub, VS Code and Docker">
+<defs>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect width="1000" height="190" fill="#080706"/>
+<g opacity="0">
+  <animate attributeName="opacity" values="0;1" begin="4.8s" dur="1s" fill="freeze"/>
+  <g fill="none" stroke="#9A6428" stroke-width="2" shape-rendering="crispEdges">
+    <rect x="8" y="8" width="184" height="78"/><rect x="208" y="8" width="184" height="78"/>
+    <rect x="408" y="8" width="184" height="78"/><rect x="608" y="8" width="184" height="78"/>
+    <rect x="808" y="8" width="184" height="78"/>
+    <rect x="8" y="102" width="184" height="78"/><rect x="208" y="102" width="184" height="78"/>
+    <rect x="408" y="102" width="184" height="78"/><rect x="608" y="102" width="184" height="78"/>
+    <rect x="808" y="102" width="184" height="78"/>
+  </g>
+  <g fill="#E7A13A" filter="url(#glow)" font-family="monospace" font-size="20" font-weight="bold" text-anchor="middle">
+    <text x="100" y="40">HTML</text><text x="300" y="40">CSS</text>
+    <text x="500" y="40">JS</text><text x="700" y="40">PY</text><text x="900" y="40">NODE</text>
+    <text x="100" y="134">EXP</text><text x="300" y="134">GIT</text>
+    <text x="500" y="134">GH</text><text x="700" y="134">VSC</text><text x="900" y="134">DKR</text>
+  </g>
+  <g fill="#F0C477" font-family="monospace" font-size="11" letter-spacing="1" text-anchor="middle">
+    <text x="100" y="66">WEB STRUCTURE</text><text x="300" y="66">STYLE ENGINE</text>
+    <text x="500" y="66">SCRIPT CORE</text><text x="700" y="66">LANGUAGE</text><text x="900" y="66">RUNTIME</text>
+    <text x="100" y="160">SERVER</text><text x="300" y="160">VERSION CTRL</text>
+    <text x="500" y="160">REPOSITORY</text><text x="700" y="160">EDITOR</text><text x="900" y="160">CONTAINER</text>
+  </g>
+  <g fill="#C58A38">
+    <path d="M18 17h6v6h-6z M176 17h6v6h-6z M218 17h6v6h-6z M376 17h6v6h-6z M418 17h6v6h-6z M576 17h6v6h-6z M618 17h6v6h-6z M776 17h6v6h-6z M818 17h6v6h-6z M976 17h6v6h-6z"/>
+    <path d="M18 111h6v6h-6z M176 111h6v6h-6z M218 111h6v6h-6z M376 111h6v6h-6z M418 111h6v6h-6z M576 111h6v6h-6z M618 111h6v6h-6z M776 111h6v6h-6z M818 111h6v6h-6z M976 111h6v6h-6z"/>
+  </g>
+  <path d="M8 94H992" stroke="#9A6428" stroke-dasharray="4 8" opacity=".6"/>
+</g>
+</svg>
