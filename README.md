@@ -44,7 +44,7 @@
 <tr><td align="center">
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode,docker&theme=dark" alt="Technology Stack" />
+<img src="./assets/pixel-tech-stack.svg?v=1" alt="Amber pixel technology stack: HTML, CSS, JavaScript, Python, Node.js, Express, Git, GitHub, VS Code and Docker" width="100%" />
 
 </div>
 </td></tr>
