@@ -85,7 +85,7 @@
 <tr><td align="center">
 <img src="./assets/pixel-achievement-heading.svg?v=1" alt="Animated amber pixel heading: MY ACHIVEMENT" width="100%" />
 <br/>
-<img src="./assets/NVIDIA.webp" alt="Original NVIDIA Certified Associate Generative AI LLMs certificate" width="100%" />
+<img src="assets/NVIDIA.png" width="100%" />
 <br/>
 </td></tr>
 <tr><td align="center">
