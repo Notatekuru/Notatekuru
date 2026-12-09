@@ -85,7 +85,6 @@
 <tr><td align="center">
 <img src="./assets/pixel-achievement-heading.svg?v=1" alt="Animated amber pixel heading: MY ACHIVEMENT" width="100%" />
 <br/>
-<!-- Original NVIDIA certificate image will be placed here as assets/NVIDIA.webp. -->
 </td></tr>
 <tr><td align="center">
 <div align="center">
