@@ -83,6 +83,11 @@
 <table width="100%" border="0" cellpadding="10" cellspacing="0">
 <tr><td align="center"><img src="./assets/pixel-access-node.svg" alt="Animated pixel access node communication panel" width="100%" /></td></tr>
 <tr><td align="center">
+<img src="./assets/pixel-achievement-heading.svg?v=1" alt="Animated amber pixel heading: MY ACHIVEMENT" width="100%" />
+<br/>
+<img src="./assets/NVIDIA.webp" alt="Original NVIDIA Certified Associate Generative AI LLMs certificate" width="100%" />
+</td></tr>
+<tr><td align="center">
 <div align="center">
 
 <a href="https://github.com/Notatekuru"><img src="./assets/pixel-github.svg" alt="Pixel badge: GitHub Notatekuru" /></a>
